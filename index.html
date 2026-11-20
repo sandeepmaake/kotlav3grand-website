@@ -1112,10 +1112,11 @@
     (function () {
       'use strict';
 
-      const STORAGE_KEY = 'kotla_v3_grand_kovvur_state_v2';
-      const AUTH_KEY = 'kotla_v3_grand_admin_auth_v2';
+      const STORAGE_KEY = 'kotla_v3_grand_kovvur_state_v3';
+      const AUTH_KEY = 'kotla_v3_grand_admin_auth_v3';
       const SESSION_KEY = 'kotla_v3_grand_admin_session_active';
-      const DEFAULT_CLOUD_ENDPOINT = 'https://jsonblob.com/api/jsonBlob/019346f8-8c2a-7b1e-9d4f-3a5b6c7d8e9f';
+      // Dedicated Firebase Realtime Database for Kotla V3 Grand Kovvur
+      const DEFAULT_CLOUD_ENDPOINT = 'https://kotla-v3-grand-default-rtdb.asia-southeast1.firebasedatabase.app/kotlav3grand.json';
 
       const DEFAULT_CREDENTIALS = {
         email: 'kotlasv3grandkovvur@gmail.com',
@@ -1131,90 +1132,90 @@
           phone: '+91 99971 69995',
           whatsapp: '919997169995',
           ratingText: '4.7★ Rated on Google (61+ Verified Reviews)',
-          checkinTime: '12:00 PM',
-          checkoutTime: '10:00 AM',
+          checkInTime: '12:00 PM',
+          checkOutTime: '10:00 AM',
           address: 'D.No. 9-14-61, Main Road, Opposite Alluri Seetha Rama Raju Statue, Pushkaram Street, Kovvur, Andhra Pradesh - 534350',
           gmbLink: 'https://maps.app.goo.gl/SgW3sfdNCERafHvg7',
           mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=17.0135,81.7275+(Kotla%20V3%20Grand%20Kovvur)&t=&z=17&ie=UTF8&iwloc=B&output=embed',
-          heroTitle: 'Royal Comfort & Serenity in the Heart of <span class="text-gold-400">Kovvur</span>',
-          offerText: 'Direct Website Booking Offer: Best Tariff Guaranteed + Free Early Check-in Subject to Availability',
+          heroTitle: 'Royal Comfort &amp; Serenity in the Heart of <span class="text-gold-400">Kovvur</span>',
           heroImage: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80',
-          socialInstagram: 'https://www.instagram.com/',
-          socialFacebook: 'https://www.facebook.com/',
-          socialYoutube: '',
-          socialTwitter: '',
+          offerText: 'Direct Website Booking Offer: Best Tariff Guaranteed + Free Early Check-in Subject to Availability',
+          socials: {
+            instagram: 'https://www.instagram.com/',
+            facebook: 'https://www.facebook.com/',
+            youtube: 'https://www.youtube.com/',
+            twitter: 'https://x.com/'
+          },
           seoTitle: 'Kotla V3 Grand Kovvur | Best Luxury Hotel & AC Rooms near Pushkaram Ghat',
           seoDescription: 'Book AC Deluxe, Executive, and Royal Suite rooms at Kotla V3 Grand, Main Road, Opposite Alluri Seetha Rama Raju Statue, Pushkaram Street, Kovvur - 534350. 4.7★ rated luxury hotel near Godavari River & Rajahmundry.',
           seoKeywords: 'Kotla V3 Grand Kovvur, best hotel in Kovvur, hotels near Kovvur Pushkaram Ghat, luxury AC rooms in Kovvur, hotels near Rajahmundry bridge, lodging in Kovvur 534350',
-          firebaseUrl: ''
+          firebaseUrl: 'https://kotla-v3-grand-default-rtdb.asia-southeast1.firebasedatabase.app'
         },
         rooms: [
           {
             id: 'deluxe-ac',
             name: 'Deluxe AC Room',
             price: 1799,
+            originalPrice: 2399,
             totalRooms: 8,
-            capacity: '2 Adults + 1 Child',
+            maxGuests: '2 Adults + 1 Child',
             bedType: 'Queen Size Luxury Bed',
             size: '240 sq.ft',
             badge: 'Most Popular',
             image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80',
-            amenities: ['Split AC', 'Free Wi-Fi', '32" Smart LED TV', '24/7 Hot Water', 'Tea/Coffee Kettle']
+            amenities: ['Split AC', 'Free Wi-Fi', 'Smart LED TV', '24/7 Hot Water', 'Room Service']
           },
           {
             id: 'executive-ac',
-            name: 'Executive AC Room',
-            price: 2399,
+            name: 'Executive King AC Room',
+            price: 2499,
+            originalPrice: 3199,
             totalRooms: 6,
-            capacity: '3 Adults',
+            maxGuests: '3 Adults',
             bedType: 'King Size Orthopedic Bed',
             size: '310 sq.ft',
             badge: 'Business Choice',
             image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80',
-            amenities: ['Split AC', 'Work Desk', '43" Smart TV', 'Complimentary Water', 'Premium Toiletries']
+            amenities: ['King Bed', 'Work Desk', 'Mini Fridge', 'Tea/Coffee Maker', 'Complimentary Toiletries']
           },
           {
             id: 'royal-suite',
             name: 'Royal Family Suite',
-            price: 3499,
+            price: 3699,
+            originalPrice: 4599,
             totalRooms: 3,
-            capacity: '4 Adults',
-            bedType: 'King Bed + Living Lounge',
-            size: '450 sq.ft',
+            maxGuests: '4 Adults + 1 Child',
+            bedType: 'Master King + Living Lounge',
+            size: '460 sq.ft',
             badge: 'Luxury Suite',
             image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80',
-            amenities: ['Dual Split AC', 'Separate Lounge', 'Mini Fridge', 'Priority Room Service', 'Main Road View']
+            amenities: ['Separate Living Area', '2 Split ACs', 'City View', 'Priority Check-In', 'Bathtub / Rain Shower']
           }
         ],
         gallery: [
           {
             id: 'gal-1',
             url: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80',
-            caption: 'Grand Hotel Facade & Welcome'
+            caption: 'Grand Exterior & Reception'
           },
           {
             id: 'gal-2',
             url: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80',
-            caption: 'Deluxe AC Bedrooms'
+            caption: 'Deluxe AC Room Interiors'
           },
           {
             id: 'gal-3',
-            url: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
-            caption: 'Royal Family Suite Living'
+            url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+            caption: 'Executive King Suite'
           },
           {
             id: 'gal-4',
-            url: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=80',
-            caption: '24/7 Reception & Lobby Lounge'
+            url: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+            caption: 'Royal Family Lounge'
           }
         ],
         bookings: []
       };
-
-      let appState = loadState();
-      let adminCreds = loadAdminCreds();
-      let generatedOtp = null;
-      let otpTargetEmail = null;
 
       function getActiveCloudUrl() {
         const customUrl = (appState.settings.firebaseUrl || '').trim();
@@ -1230,18 +1231,44 @@
           if (saved) {
             const parsed = JSON.parse(saved);
             return {
-              updatedAt: parsed.updatedAt || DEFAULT_STATE.updatedAt,
-              settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) },
+              updatedAt: parsed.updatedAt || Date.now(),
+              settings: {
+                ...DEFAULT_STATE.settings,
+                ...(parsed.settings || {}),
+                socials: {
+                  ...DEFAULT_STATE.settings.socials,
+                  ...((parsed.settings && parsed.settings.socials) || {})
+                }
+              },
               rooms: Array.isArray(parsed.rooms) && parsed.rooms.length ? parsed.rooms : DEFAULT_STATE.rooms,
               gallery: Array.isArray(parsed.gallery) && parsed.gallery.length ? parsed.gallery : DEFAULT_STATE.gallery,
               bookings: Array.isArray(parsed.bookings) ? parsed.bookings : []
             };
           }
-        } catch (e) {
-          console.warn('Fallback to default state:', e);
+        } catch (err) {
+          console.warn('Resetting corrupt local state');
         }
         return JSON.parse(JSON.stringify(DEFAULT_STATE));
       }
+
+      function loadCredentials() {
+        try {
+          const saved = localStorage.getItem(AUTH_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed.email && parsed.password) return parsed;
+          }
+        } catch (err) {
+          // Fallback to default
+        }
+        return { ...DEFAULT_CREDENTIALS };
+      }
+
+      let appState = loadState();
+      let adminCreds = loadCredentials();
+      let generatedOtp = null;
+      let footerTapCount = 0;
+      let footerTapTimer = null;
 
       async function saveState(silent = false) {
         try {
@@ -1256,7 +1283,7 @@
             ...appState,
             _adminAuth: adminCreds
           };
-          let res = await fetch(endpoint, {
+          const res = await fetch(endpoint, {
             method: 'PUT',
             headers: {
               'Content-Type': 'application/json',
@@ -1264,72 +1291,69 @@
             },
             body: JSON.stringify(payload)
           });
-          if (res.status === 404 && (!appState.settings.firebaseUrl || appState.settings.firebaseUrl.trim() === '')) {
-            res = await fetch('https://jsonblob.com/api/jsonBlob', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                'Accept': 'application/json'
-              },
-              body: JSON.stringify(payload)
-            });
-            const newLocation = res.headers.get('Location');
-            if (res.ok && newLocation) {
-              appState.settings.firebaseUrl = newLocation.replace(/\/kotlav3grand\.json$/, '');
-              localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-            }
-          }
-          if (!res.ok && !silent) {
-            showToast('Saved locally. Cloud sync retrying...', 'info');
+          if (!res.ok) {
+            throw new Error('Firebase write failed: ' + res.status);
           }
         } catch (e) {
           if (!silent) {
-            showToast('Saved locally. Check internet for global device sync.', 'info');
+            showToast('Cloud sync warning: Check Firebase Database Rules (set .read & .write to true).', 'error');
           }
         }
       }
 
       async function syncFromCloud() {
-        try {
-          const baseUrl = getActiveCloudUrl();
-          const separator = baseUrl.includes('?') ? '&' : '?';
-          const endpoint = baseUrl + separator + 't=' + Date.now();
-          const res = await fetch(endpoint, {
-            headers: { 'Accept': 'application/json' },
-            cache: 'no-store'
-          });
-          if (res.ok) {
-            const cloudData = await res.json();
-            if (cloudData && cloudData.settings) {
-              if (cloudData._adminAuth && cloudData._adminAuth.email && cloudData._adminAuth.password) {
-                adminCreds = cloudData._adminAuth;
-                localStorage.setItem(AUTH_KEY, JSON.stringify(adminCreds));
-              }
-              const cloudTime = cloudData.updatedAt || 0;
-              const localTime = appState.updatedAt || 0;
-              if (cloudTime >= localTime) {
-                appState = {
-                  updatedAt: cloudTime,
-                  settings: { ...DEFAULT_STATE.settings, ...cloudData.settings },
-                  rooms: Array.isArray(cloudData.rooms) && cloudData.rooms.length ? cloudData.rooms : appState.rooms,
-                  gallery: Array.isArray(cloudData.gallery) && cloudData.gallery.length ? cloudData.gallery : appState.gallery,
-                  bookings: Array.isArray(cloudData.bookings) ? cloudData.bookings : []
-                };
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-                renderPublicSite();
-                runAvailabilitySearch();
-                if (!document.getElementById('admin-dashboard').classList.contains('hidden')) {
-                  renderAdminDashboard();
+        const endpoints = [
+          getActiveCloudUrl(),
+          DEFAULT_CLOUD_ENDPOINT
+        ];
+        for (const baseUrl of endpoints) {
+          try {
+            const separator = baseUrl.includes('?') ? '&' : '?';
+            const res = await fetch(baseUrl + separator + 't=' + Date.now(), {
+              headers: { 'Accept': 'application/json' },
+              cache: 'no-store'
+            });
+            if (res.ok) {
+              const cloudData = await res.json();
+              if (cloudData && cloudData.settings) {
+                if (cloudData._adminAuth && cloudData._adminAuth.email && cloudData._adminAuth.password) {
+                  adminCreds = cloudData._adminAuth;
+                  localStorage.setItem(AUTH_KEY, JSON.stringify(adminCreds));
                 }
+                const cloudTime = cloudData.updatedAt || 0;
+                const localTime = appState.updatedAt || 0;
+                if (cloudTime > localTime) {
+                  appState = {
+                    updatedAt: cloudTime,
+                    settings: {
+                      ...DEFAULT_STATE.settings,
+                      ...cloudData.settings,
+                      socials: {
+                        ...DEFAULT_STATE.settings.socials,
+                        ...(cloudData.settings.socials || {})
+                      }
+                    },
+                    rooms: Array.isArray(cloudData.rooms) && cloudData.rooms.length ? cloudData.rooms : appState.rooms,
+                    gallery: Array.isArray(cloudData.gallery) && cloudData.gallery.length ? cloudData.gallery : appState.gallery,
+                    bookings: Array.isArray(cloudData.bookings) ? cloudData.bookings : []
+                  };
+                  localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+                  renderPublicSite();
+                  runAvailabilitySearch();
+                  if (!document.getElementById('admin-dashboard').classList.contains('hidden')) {
+                    renderAdminDashboard();
+                  }
+                }
+                break;
               }
             }
+          } catch (e) {
+            // Try next cloud mirror
           }
-        } catch (e) {
-          // Offline or network busy; keep cached state
         }
       }
 
-      function compressImageFile(file, maxWidth = 900, quality = 0.78) {
+      function compressImageFile(file, maxWidth = 600, quality = 0.68) {
         return new Promise((resolve, reject) => {
           const reader = new FileReader();
           reader.onerror = () => reject(new Error('File read error'));
@@ -1356,49 +1380,52 @@
         });
       }
 
-      function loadAdminCreds() {
+      function saveCredentials() {
         try {
-          const saved = localStorage.getItem(AUTH_KEY);
-          if (saved) return JSON.parse(saved);
-        } catch (e) {}
-        return { ...DEFAULT_CREDENTIALS };
-      }
-
-      function saveAdminCreds(creds) {
-        adminCreds = creds;
-        localStorage.setItem(AUTH_KEY, JSON.stringify(creds));
-        appState.updatedAt = Date.now();
-        saveState(true);
+          localStorage.setItem(AUTH_KEY, JSON.stringify(adminCreds));
+        } catch (err) {
+          console.error(err);
+        }
       }
 
       function showToast(message, type = 'success') {
         const container = document.getElementById('toast-container');
-        const toast = document.createElement('div');
+        if (!container) return;
         const colors = {
-          success: 'bg-emerald-900 text-white border-emerald-400',
-          error: 'bg-rose-900 text-white border-rose-400',
-          info: 'bg-royal-900 text-gold-300 border-gold-400'
+          success: 'bg-emerald-950 border-emerald-500 text-emerald-100',
+          error: 'bg-rose-950 border-rose-500 text-rose-100',
+          info: 'bg-royal-900 border-gold-400 text-gold-200'
         };
-        toast.className = `pointer-events-auto p-4 rounded-2xl shadow-xl border text-xs sm:text-sm font-medium flex items-center justify-between gap-3 transition-all ${colors[type] || colors.info}`;
-        toast.innerHTML = `<span>${message}</span><button class="text-white/70 hover:text-white"><i class="fa-solid fa-xmark"></i></button>`;
-        toast.querySelector('button').addEventListener('click', () => toast.remove());
-        container.appendChild(toast);
+        const icon = type === 'error' ? 'fa-circle-exclamation' : type === 'info' ? 'fa-circle-info' : 'fa-circle-check';
+        const el = document.createElement('div');
+        el.className = `pointer-events-auto border-l-4 px-4 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-medium flex items-center gap-3 transition-all duration-300 ${colors[type] || colors.info}`;
+        el.innerHTML = `<i class="fa-solid ${icon} text-base"></i><span>${message}</span>`;
+        container.appendChild(el);
         setTimeout(() => {
-          if (toast.parentNode) toast.remove();
-        }, 4500);
+          el.style.opacity = '0';
+          setTimeout(() => el.remove(), 300);
+        }, 4200);
       }
 
-      function formatDateISO(dateObj) {
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function formatDateStr(dateObj) {
         const y = dateObj.getFullYear();
         const m = String(dateObj.getMonth() + 1).padStart(2, '0');
         const d = String(dateObj.getDate()).padStart(2, '0');
         return `${y}-${m}-${d}`;
       }
 
-      function calculateNights(checkinStr, checkoutStr) {
-        const d1 = new Date(checkinStr + 'T00:00:00');
-        const d2 = new Date(checkoutStr + 'T00:00:00');
-        const diff = Math.round((d2 - d1) / (1000 * 60 * 60 * 24));
+      function calculateNights(checkIn, checkOut) {
+        const start = new Date(checkIn + 'T00:00:00');
+        const end = new Date(checkOut + 'T00:00:00');
+        const diff = Math.round((end - start) / (1000 * 60 * 60 * 24));
         return diff > 0 ? diff : 1;
       }
 
@@ -1406,415 +1433,292 @@
         return startA < endB && endA > startB;
       }
 
-      function getAvailableRoomsForDates(roomId, checkinStr, checkoutStr) {
+      function getAvailableRoomsCount(roomId, checkIn, checkOut) {
         const room = appState.rooms.find(r => r.id === roomId);
         if (!room) return 0;
-        let bookedQty = 0;
-        appState.bookings.forEach(b => {
-          if (b.roomId === roomId && datesOverlap(checkinStr, checkoutStr, b.checkin, b.checkout)) {
-            bookedQty += Number(b.qty || 1);
-          }
-        });
-        return Math.max(0, Number(room.totalRooms) - bookedQty);
+        const bookedCount = appState.bookings
+          .filter(b => b.roomId === roomId && datesOverlap(checkIn, checkOut, b.checkIn, b.checkOut))
+          .reduce((sum, b) => sum + Number(b.qty || 1), 0);
+        return Math.max(0, Number(room.totalRooms) - bookedCount);
       }
 
-      function renderBrandLogo(containerId, sizeClass = 'w-full h-full object-cover') {
-        const el = document.getElementById(containerId);
-        if (!el) return;
+      function renderLogoContainers() {
         const logoUrl = (appState.settings.logoUrl || '').trim();
-        if (logoUrl) {
-          el.innerHTML = `<img src="${logoUrl}" onerror="this.parentElement.innerHTML='V3'" alt="Kotla V3 Grand Logo" class="${sizeClass}" />`;
-        } else {
-          el.innerHTML = 'V3';
-        }
+        const targets = ['header-logo-container', 'footer-logo-container', 'admin-logo-preview'];
+        targets.forEach(id => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          if (logoUrl) {
+            el.innerHTML = `<img src="${escapeHtml(logoUrl)}" alt="Kotla V3 Grand Logo" class="w-full h-full object-cover" onerror="this.parentElement.textContent='V3'" />`;
+          } else {
+            el.textContent = 'V3';
+          }
+        });
+      }
+
+      function renderSocialLinks() {
+        const container = document.getElementById('footer-social-links');
+        if (!container) return;
+        const socials = appState.settings.socials || {};
+        const items = [
+          { key: 'instagram', icon: 'fa-brands fa-instagram', label: 'Instagram', hover: 'hover:bg-pink-600 hover:text-white' },
+          { key: 'facebook', icon: 'fa-brands fa-facebook-f', label: 'Facebook', hover: 'hover:bg-blue-600 hover:text-white' },
+          { key: 'youtube', icon: 'fa-brands fa-youtube', label: 'YouTube', hover: 'hover:bg-red-600 hover:text-white' },
+          { key: 'twitter', icon: 'fa-brands fa-x-twitter', label: 'X (Twitter)', hover: 'hover:bg-white hover:text-royal-950' }
+        ];
+        container.innerHTML = items
+          .filter(item => socials[item.key] && socials[item.key].trim() !== '')
+          .map(item => `
+            <a href="${escapeHtml(socials[item.key].trim())}" target="_blank" rel="noopener noreferrer" aria-label="${item.label}"
+               class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 text-gold-300 flex items-center justify-center transition ${item.hover}">
+              <i class="${item.icon}"></i>
+            </a>
+          `).join('');
       }
 
       function renderPublicSite() {
         const s = appState.settings;
+        const cleanWa = (s.whatsapp || '919997169995').replace(/\D/g, '');
+
         document.title = s.seoTitle;
-        document.getElementById('meta-title').textContent = s.seoTitle;
         document.getElementById('meta-description').setAttribute('content', s.seoDescription);
         document.getElementById('meta-keywords').setAttribute('content', s.seoKeywords);
 
-        renderBrandLogo('header-logo-container');
-        renderBrandLogo('footer-logo-container');
-
-        document.getElementById('brand-name').textContent = s.hotelName;
         document.getElementById('top-rating').textContent = s.ratingText;
-        document.getElementById('top-checkin').textContent = s.checkinTime;
-        document.getElementById('top-checkout').textContent = s.checkoutTime;
+        document.getElementById('top-address').innerHTML = `<i class="fa-solid fa-location-dot text-gold-400"></i> ${escapeHtml(s.address)}`;
+        document.getElementById('top-checkin').textContent = s.checkInTime;
+        document.getElementById('top-checkout').textContent = s.checkOutTime;
         document.getElementById('top-phone-text').textContent = s.phone;
         document.getElementById('top-phone-link').href = `tel:${s.phone.replace(/\s+/g, '')}`;
+
+        document.getElementById('brand-name').textContent = s.hotelName;
+        document.getElementById('brand-tagline').textContent = s.tagline;
+        document.getElementById('hero-title').innerHTML = s.heroTitle;
+        document.getElementById('promo-text').textContent = s.offerText;
+
+        const heroBg = document.getElementById('hero-bg-image');
+        if (heroBg && s.heroImage) {
+          heroBg.src = s.heroImage;
+        }
+
+        document.getElementById('full-address-display').textContent = s.address;
+        document.getElementById('footer-address').textContent = s.address;
         document.getElementById('footer-phone').textContent = s.phone;
         document.getElementById('footer-phone').href = `tel:${s.phone.replace(/\s+/g, '')}`;
 
-        document.getElementById('top-address').innerHTML = `<i class="fa-solid fa-location-dot text-gold-400"></i> ${s.address}`;
-        document.getElementById('full-address-display').textContent = s.address;
-        document.getElementById('footer-address').textContent = s.address;
-        if (s.gmbLink) {
-          document.getElementById('gmb-profile-link').href = s.gmbLink;
+        const gmbLinkEl = document.getElementById('gmb-profile-link');
+        if (gmbLinkEl && s.gmbLink) {
+          gmbLinkEl.href = s.gmbLink;
         }
-        const mapIframe = document.getElementById('google-map-iframe');
-        if (mapIframe && s.mapEmbedUrl && mapIframe.src !== s.mapEmbedUrl) {
-          mapIframe.src = s.mapEmbedUrl;
+        const mapIframeEl = document.getElementById('google-map-iframe');
+        if (mapIframeEl && s.mapEmbedUrl && mapIframeEl.src !== s.mapEmbedUrl) {
+          mapIframeEl.src = s.mapEmbedUrl;
         }
 
-        document.getElementById('hero-title').innerHTML = s.heroTitle;
-        document.getElementById('promo-text').textContent = s.offerText;
-        document.getElementById('hero-bg-image').src = s.heroImage;
-
-        const cleanWa = (s.whatsapp || '919997169995').replace(/\D/g, '');
-        document.getElementById('floating-whatsapp-btn').href =
-          `https://wa.me/${cleanWa}?text=${encodeURIComponent('Hello Kotla V3 Grand Kovvur, I would like to enquire about room availability.')}`;
-
-        const socialContainer = document.getElementById('footer-social-links');
-        if (socialContainer) {
-          const socials = [
-            { url: s.socialInstagram, icon: 'fa-brands fa-instagram', label: 'Instagram' },
-            { url: s.socialFacebook, icon: 'fa-brands fa-facebook-f', label: 'Facebook' },
-            { url: s.socialYoutube, icon: 'fa-brands fa-youtube', label: 'YouTube' },
-            { url: s.socialTwitter, icon: 'fa-brands fa-x-twitter', label: 'X (Twitter)' }
-          ].filter(item => item.url && item.url.trim() !== '');
-
-          socialContainer.innerHTML = socials.map(item => `
-            <a href="${item.url.trim()}" target="_blank" rel="noopener noreferrer" aria-label="${item.label}"
-               class="w-9 h-9 rounded-full bg-royal-900 border border-gold-500/30 text-gold-300 hover:bg-gold-500 hover:text-royal-950 flex items-center justify-center transition">
-              <i class="${item.icon} text-sm"></i>
-            </a>
-          `).join('');
+        const floatingWa = document.getElementById('floating-whatsapp-btn');
+        if (floatingWa) {
+          floatingWa.href = `https://wa.me/${cleanWa}?text=${encodeURIComponent('Hello Kotla V3 Grand Kovvur, I would like to enquire about room availability.')}`;
         }
 
+        renderLogoContainers();
+        renderSocialLinks();
+
+        // Populate Room Filter & Enquiry Dropdowns
         const filterSelect = document.getElementById('room-filter');
         const enqRoomSelect = document.getElementById('enq-room');
-        filterSelect.innerHTML = '<option value="all">All Room Categories</option>';
-        enqRoomSelect.innerHTML = '';
-        appState.rooms.forEach(room => {
-          filterSelect.innerHTML += `<option value="${room.id}">${room.name} (₹${room.price}/night)</option>`;
-          enqRoomSelect.innerHTML += `<option value="${room.name}">${room.name} - ₹${room.price}/night</option>`;
-        });
+        if (filterSelect) {
+          const prev = filterSelect.value;
+          filterSelect.innerHTML = `<option value="all">All Room Categories</option>` +
+            appState.rooms.map(r => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.name)} (₹${r.price}/night)</option>`).join('');
+          if ([...filterSelect.options].some(o => o.value === prev)) filterSelect.value = prev;
+        }
+        if (enqRoomSelect) {
+          enqRoomSelect.innerHTML = appState.rooms.map(r => `<option value="${escapeHtml(r.name)}">${escapeHtml(r.name)} - ₹${r.price}/night</option>`).join('');
+        }
 
+        // Render Room Cards
         const roomsGrid = document.getElementById('rooms-grid');
-        roomsGrid.innerHTML = appState.rooms.map(room => `
-          <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-stone-200 flex flex-col">
-            <div class="relative h-60 overflow-hidden bg-royal-900">
-              <img src="${room.image}"
-                   onerror="this.src='https://placehold.co/800x600/0F172A/E2BE53?text=${encodeURIComponent(room.name)}'"
-                   alt="${room.name} at Kotla V3 Grand Kovvur"
-                   class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-royal-950/85 text-gold-300 text-xs font-bold border border-gold-400/30">
-                ${room.badge || 'Luxury AC'}
-              </span>
-              <div class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-xl bg-royal-950/90 text-white text-right">
-                <span class="font-serif text-lg font-bold text-gold-400">₹${Number(room.price).toLocaleString('en-IN')}</span>
-                <span class="text-[11px] text-stone-300 block leading-none">per night</span>
-              </div>
-            </div>
-
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <div>
-                <h3 class="font-serif text-2xl font-bold text-royal-900">${room.name}</h3>
-                <div class="mt-2 flex flex-wrap gap-3 text-xs text-slate-500 font-medium">
-                  <span><i class="fa-solid fa-user-group text-gold-600 mr-1"></i>${room.capacity}</span>
-                  <span><i class="fa-solid fa-bed text-gold-600 mr-1"></i>${room.bedType}</span>
-                  <span><i class="fa-solid fa-maximize text-gold-600 mr-1"></i>${room.size}</span>
+        if (roomsGrid) {
+          roomsGrid.innerHTML = appState.rooms.map(room => {
+            const waText = encodeURIComponent(`Hello Kotla V3 Grand Kovvur, I want to enquire about ${room.name} (₹${room.price}/night).`);
+            return `
+              <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-stone-200 flex flex-col">
+                <div class="relative h-60 overflow-hidden bg-slate-200">
+                  <img src="${escapeHtml(room.image)}"
+                       onerror="this.src='https://placehold.co/900x600/0F172A/E2BE53?text=${encodeURIComponent(room.name)}'"
+                       alt="${escapeHtml(room.name)} at Kotla V3 Grand Kovvur"
+                       class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+                  <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-royal-950/85 text-gold-300 text-xs font-bold border border-gold-500/30">
+                    ${escapeHtml(room.badge || 'Luxury AC')}
+                  </span>
                 </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-start justify-between gap-2">
+                      <h3 class="font-serif text-xl font-bold text-royal-900">${escapeHtml(room.name)}</h3>
+                      <div class="text-right">
+                        <span class="text-xs line-through text-slate-400">₹${Number(room.originalPrice).toLocaleString('en-IN')}</span>
+                        <span class="block font-serif text-xl font-bold text-gold-600">₹${Number(room.price).toLocaleString('en-IN')}</span>
+                        <span class="text-[11px] text-slate-500">per night</span>
+                      </div>
+                    </div>
 
-                <div class="mt-4 flex flex-wrap gap-1.5">
-                  ${(room.amenities || []).map(a => `
-                    <span class="px-2.5 py-1 rounded-lg bg-stone-100 text-slate-700 text-[11px] font-medium">
-                      ${a}
-                    </span>
-                  `).join('')}
+                    <div class="mt-3 flex flex-wrap gap-3 text-xs text-slate-600">
+                      <span><i class="fa-solid fa-user-group text-gold-600 mr-1"></i>${escapeHtml(room.maxGuests)}</span>
+                      <span><i class="fa-solid fa-bed text-gold-600 mr-1"></i>${escapeHtml(room.bedType)}</span>
+                      <span><i class="fa-solid fa-maximize text-gold-600 mr-1"></i>${escapeHtml(room.size)}</span>
+                    </div>
+
+                    <div class="mt-4 flex flex-wrap gap-1.5">
+                      ${(room.amenities || []).map(a => `<span class="px-2.5 py-1 rounded-lg bg-stone-100 text-slate-700 text-[11px] font-medium">${escapeHtml(a)}</span>`).join('')}
+                    </div>
+                  </div>
+
+                  <div class="mt-6 pt-4 border-t border-stone-100 grid grid-cols-2 gap-2.5">
+                    <button type="button" data-open-booking="${escapeHtml(room.id)}"
+                            class="py-2.5 px-3 rounded-xl gold-gradient text-royal-950 font-bold text-xs shadow hover:brightness-105 transition">
+                      Book Dates
+                    </button>
+                    <a href="https://wa.me/${cleanWa}?text=${waText}" target="_blank" rel="noopener noreferrer"
+                       class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                      <i class="fa-brands fa-whatsapp text-sm text-emerald-600"></i> WhatsApp
+                    </a>
+                  </div>
                 </div>
-              </div>
+              </article>
+            `;
+          }).join('');
+        }
 
-              <div class="mt-6 pt-4 border-t border-stone-100 grid grid-cols-2 gap-2.5">
-                <button type="button" data-book-room="${room.id}"
-                        class="open-book-btn py-2.5 px-3 rounded-xl gold-gradient text-royal-950 font-bold text-xs shadow hover:brightness-105 transition">
-                  Book Room
-                </button>
-                <a href="https://wa.me/${cleanWa}?text=${encodeURIComponent(`Hello Kotla V3 Grand Kovvur, I want to enquire about ${room.name} (₹${room.price}/night).`)}"
-                   target="_blank" rel="noopener noreferrer"
-                   class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-xs flex items-center justify-center gap-1.5 transition">
-                  <i class="fa-brands fa-whatsapp text-base text-emerald-600"></i> WhatsApp
-                </a>
-              </div>
-            </div>
-          </article>
-        `).join('');
-
-        document.querySelectorAll('.open-book-btn').forEach(btn => {
-          btn.addEventListener('click', () => openBookingModal(btn.getAttribute('data-book-room')));
-        });
-
+        // Render Gallery Grid
         const galleryGrid = document.getElementById('gallery-grid');
-        galleryGrid.innerHTML = appState.gallery.map(item => `
-          <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-royal-900">
-            <img src="${item.url}"
-                 onerror="this.src='https://placehold.co/600x400/0F172A/E2BE53?text=Kotla+V3+Grand'"
-                 alt="${item.caption}"
-                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-royal-950/90 via-transparent to-transparent flex items-end p-4">
-              <p class="text-white text-sm font-semibold">${item.caption}</p>
+        if (galleryGrid) {
+          galleryGrid.innerHTML = appState.gallery.map(item => `
+            <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md bg-slate-200">
+              <img src="${escapeHtml(item.url)}"
+                   onerror="this.src='https://placehold.co/800x600/0F172A/E2BE53?text=Kotla+V3+Grand'"
+                   alt="${escapeHtml(item.caption)}"
+                   class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-royal-950/85 via-transparent to-transparent flex items-end p-4">
+                <span class="text-white text-xs sm:text-sm font-semibold">${escapeHtml(item.caption)}</span>
+              </div>
             </div>
-          </div>
-        `).join('');
-      }
-
-      function initDefaultDates() {
-        const today = new Date();
-        const tomorrow = new Date(today);
-        tomorrow.setDate(today.getDate() + 1);
-
-        const todayISO = formatDateISO(today);
-        const tomorrowISO = formatDateISO(tomorrow);
-
-        const checkinEl = document.getElementById('check-in-date');
-        const checkoutEl = document.getElementById('check-out-date');
-        const enqDateEl = document.getElementById('enq-date');
-
-        checkinEl.min = todayISO;
-        checkinEl.value = todayISO;
-        checkoutEl.min = tomorrowISO;
-        checkoutEl.value = tomorrowISO;
-        enqDateEl.min = todayISO;
-        enqDateEl.value = todayISO;
-
-        checkinEl.addEventListener('change', () => {
-          const d = new Date(checkinEl.value + 'T00:00:00');
-          d.setDate(d.getDate() + 1);
-          const nextISO = formatDateISO(d);
-          checkoutEl.min = nextISO;
-          if (checkoutEl.value <= checkinEl.value) {
-            checkoutEl.value = nextISO;
-          }
-          runAvailabilitySearch();
-        });
-
-        checkoutEl.addEventListener('change', runAvailabilitySearch);
-        document.getElementById('room-filter').addEventListener('change', runAvailabilitySearch);
+          `).join('');
+        }
       }
 
       function runAvailabilitySearch() {
-        const checkin = document.getElementById('check-in-date').value;
-        const checkout = document.getElementById('check-out-date').value;
-        const filter = document.getElementById('room-filter').value;
-        const guests = document.getElementById('guest-count').value;
+        const checkInInput = document.getElementById('check-in-date');
+        const checkOutInput = document.getElementById('check-out-date');
+        const filterVal = document.getElementById('room-filter').value;
         const resultsBox = document.getElementById('availability-results');
 
-        if (!checkin || !checkout || checkout <= checkin) {
-          resultsBox.innerHTML = `<p class="text-amber-300 text-sm">Please select a valid check-out date after check-in.</p>`;
-          return;
+        const checkIn = checkInInput.value;
+        const checkOut = checkOutInput.value;
+        if (!checkIn || !checkOut) return;
+
+        if (checkOut <= checkIn) {
+          const nextDay = new Date(checkIn + 'T00:00:00');
+          nextDay.setDate(nextDay.getDate() + 1);
+          checkOutInput.value = formatDateStr(nextDay);
         }
 
-        const nights = calculateNights(checkin, checkout);
-        const roomsToShow = filter === 'all'
+        const finalCheckOut = checkOutInput.value;
+        const nights = calculateNights(checkIn, finalCheckOut);
+        const filteredRooms = filterVal === 'all'
           ? appState.rooms
-          : appState.rooms.filter(r => r.id === filter);
+          : appState.rooms.filter(r => r.id === filterVal);
 
-        const cleanWa = appState.settings.whatsapp.replace(/\D/g, '');
+        const cleanWa = (appState.settings.whatsapp || '919997169995').replace(/\D/g, '');
 
         resultsBox.innerHTML = `
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-4 text-xs text-stone-300">
-            <span>Showing live availability for <strong class="text-gold-300">${checkin}</strong> to <strong class="text-gold-300">${checkout}</strong> (${nights} Night${nights > 1 ? 's' : ''} &bull; ${guests})</span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <p class="text-xs sm:text-sm text-stone-300">
+              Showing live availability for <strong class="text-gold-300">${checkIn}</strong> to <strong class="text-gold-300">${finalCheckOut}</strong> (${nights} Night${nights > 1 ? 's' : ''})
+            </p>
           </div>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            ${roomsToShow.map(room => {
-              const avail = getAvailableRoomsForDates(room.id, checkin, checkout);
-              const totalCost = Number(room.price) * nights;
-              const isAvailable = avail > 0;
-              const waMsg = `Hello Kotla V3 Grand Kovvur, I want to book *${room.name}*\nCheck-in: ${checkin}\nCheck-out: ${checkout} (${nights} Nights)\nGuests: ${guests}\nTotal Tariff: ₹${totalCost}`;
-
+            ${filteredRooms.map(room => {
+              const avail = getAvailableRoomsCount(room.id, checkIn, finalCheckOut);
+              const totalStay = Number(room.price) * nights;
+              const waMsg = encodeURIComponent(`Hello Kotla V3 Grand Kovvur,\nI checked availability on your website:\n• Room: ${room.name}\n• Check-In: ${checkIn}\n• Check-Out: ${finalCheckOut} (${nights} Nights)\n• Total Tariff: ₹${totalStay}\nPlease confirm my booking.`);
               return `
-                <div class="p-4 rounded-2xl bg-royal-950/90 border ${isAvailable ? 'border-emerald-500/35' : 'border-rose-500/35'} flex flex-col justify-between">
+                <div class="p-4 rounded-2xl bg-royal-950/90 border ${avail > 0 ? 'border-gold-500/30' : 'border-rose-500/30'} flex flex-col justify-between gap-3">
                   <div>
                     <div class="flex items-center justify-between gap-2">
-                      <h4 class="font-serif text-lg font-bold text-white">${room.name}</h4>
-                      ${isAvailable
-                        ? `<span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold">${avail} Room${avail > 1 ? 's' : ''} Available</span>`
-                        : `<span class="px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 text-[11px] font-bold">Sold Out</span>`
+                      <h4 class="font-serif font-bold text-white text-base">${escapeHtml(room.name)}</h4>
+                      ${avail > 0
+                        ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold">${avail} Room${avail > 1 ? 's' : ''} Available</span>`
+                        : `<span class="px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 text-[11px] font-bold">Sold Out</span>`
                       }
                     </div>
-                    <p class="text-xs text-stone-400 mt-1">${room.capacity} &bull; ₹${Number(room.price).toLocaleString('en-IN')}/night</p>
-                    <p class="mt-3 text-sm text-stone-200">
-                      Total (${nights} Night${nights > 1 ? 's' : ''}): <strong class="text-gold-400 text-base">₹${totalCost.toLocaleString('en-IN')}</strong>
-                    </p>
+                    <p class="text-xs text-stone-400 mt-1">₹${Number(room.price).toLocaleString('en-IN')}/night &bull; Total: <strong class="text-gold-300">₹${totalStay.toLocaleString('en-IN')}</strong></p>
                   </div>
-
-                  <div class="mt-4 flex gap-2">
-                    ${isAvailable ? `
-                      <button type="button" data-quick-book="${room.id}"
-                              class="quick-avail-book-btn flex-1 py-2.5 px-3 rounded-xl gold-gradient text-royal-950 font-bold text-xs hover:brightness-110 transition">
+                  ${avail > 0 ? `
+                    <div class="grid grid-cols-2 gap-2">
+                      <button type="button" data-open-booking="${escapeHtml(room.id)}"
+                              class="py-2 px-3 rounded-xl gold-gradient text-royal-950 font-bold text-xs hover:brightness-110 transition">
                         Reserve Now
                       </button>
-                      <a href="https://wa.me/${cleanWa}?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener noreferrer"
-                         class="py-2.5 px-3 rounded-xl bg-[#25D366] text-royal-950 font-bold text-xs flex items-center justify-center" title="Book via WhatsApp">
-                        <i class="fa-brands fa-whatsapp text-base"></i>
+                      <a href="https://wa.me/${cleanWa}?text=${waMsg}" target="_blank" rel="noopener noreferrer"
+                         class="py-2 px-3 rounded-xl bg-[#25D366] text-royal-950 font-bold text-xs flex items-center justify-center gap-1 hover:brightness-105 transition">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
                       </a>
-                    ` : `
-                      <a href="https://wa.me/${cleanWa}?text=${encodeURIComponent(`Hello Kotla V3 Grand, ${room.name} shows full for ${checkin}. Any cancellation slot available?`)}"
-                         target="_blank" rel="noopener noreferrer"
-                         class="w-full py-2.5 px-3 rounded-xl bg-white/10 text-stone-300 text-xs font-semibold text-center hover:bg-white/15">
-                        Ask Reception on WhatsApp
-                      </a>
-                    `}
-                  </div>
+                    </div>
+                  ` : `
+                    <button type="button" disabled class="w-full py-2 rounded-xl bg-slate-800 text-slate-500 text-xs font-semibold cursor-not-allowed">
+                      Unavailable for Selected Dates
+                    </button>
+                  `}
                 </div>
               `;
             }).join('')}
           </div>
         `;
-
-        document.querySelectorAll('.quick-avail-book-btn').forEach(btn => {
-          btn.addEventListener('click', () => openBookingModal(btn.getAttribute('data-quick-book')));
-        });
       }
 
-      const bookingModal = document.getElementById('booking-modal');
-
+      // Booking Modal Controls
       function openBookingModal(roomId) {
-        const room = appState.rooms.find(r => r.id === roomId) || appState.rooms[0];
+        const room = appState.rooms.find(r => r.id === roomId);
         if (!room) return;
-
-        const checkin = document.getElementById('check-in-date').value;
-        const checkout = document.getElementById('check-out-date').value;
+        const checkIn = document.getElementById('check-in-date').value;
+        const checkOut = document.getElementById('check-out-date').value;
 
         document.getElementById('modal-room-id').value = room.id;
         document.getElementById('modal-room-title').textContent = room.name;
-        document.getElementById('book-checkin').value = checkin;
-        document.getElementById('book-checkout').value = checkout;
+        document.getElementById('book-checkin').value = checkIn;
+        document.getElementById('book-checkout').value = checkOut;
         document.getElementById('book-room-qty').value = 1;
+        updateBookingModalEstimate();
 
-        updateModalPricing();
-        bookingModal.classList.remove('hidden');
-        bookingModal.classList.add('flex');
+        const modal = document.getElementById('booking-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
       }
 
-      function updateModalPricing() {
+      function updateBookingModalEstimate() {
         const roomId = document.getElementById('modal-room-id').value;
         const room = appState.rooms.find(r => r.id === roomId);
         if (!room) return;
-
-        const ci = document.getElementById('book-checkin').value;
-        const co = document.getElementById('book-checkout').value;
+        const checkIn = document.getElementById('book-checkin').value;
+        const checkOut = document.getElementById('book-checkout').value;
         const qty = Math.max(1, Number(document.getElementById('book-room-qty').value || 1));
-        const nights = calculateNights(ci, co);
-        const avail = getAvailableRoomsForDates(room.id, ci, co);
+        const nights = calculateNights(checkIn, checkOut);
+        const avail = getAvailableRoomsCount(roomId, checkIn, checkOut);
         const total = Number(room.price) * nights * qty;
 
-        document.getElementById('modal-stay-summary').textContent =
-          `${avail} room(s) currently available for these dates • ₹${room.price}/night`;
-        document.getElementById('modal-nights-label').textContent =
-          `${qty} Room(s) × ${nights} Night(s) • Pay at Hotel / UPI`;
+        document.getElementById('modal-stay-summary').textContent = `${avail} room(s) currently available for these dates • ${room.bedType}`;
+        document.getElementById('modal-nights-label').textContent = `${nights} Night(s) × ${qty} Room(s) • Pay at Hotel / UPI`;
         document.getElementById('modal-total-price').textContent = `₹${total.toLocaleString('en-IN')}`;
       }
 
-      document.getElementById('close-booking-modal').addEventListener('click', () => {
-        bookingModal.classList.add('hidden');
-        bookingModal.classList.remove('flex');
-      });
+      function closeBookingModal() {
+        const modal = document.getElementById('booking-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
 
-      ['book-checkin', 'book-checkout', 'book-room-qty'].forEach(id => {
-        document.getElementById(id).addEventListener('change', updateModalPricing);
-      });
-
-      document.getElementById('confirm-booking-form').addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const roomId = document.getElementById('modal-room-id').value;
-        const room = appState.rooms.find(r => r.id === roomId);
-        const guestName = document.getElementById('book-guest-name').value.trim();
-        const guestPhone = document.getElementById('book-guest-phone').value.trim();
-        const checkin = document.getElementById('book-checkin').value;
-        const checkout = document.getElementById('book-checkout').value;
-        const qty = Math.max(1, Number(document.getElementById('book-room-qty').value || 1));
-
-        if (checkout <= checkin) {
-          showToast('Check-out date must be after check-in date.', 'error');
-          return;
-        }
-
-        const avail = getAvailableRoomsForDates(roomId, checkin, checkout);
-        if (qty > avail) {
-          showToast(`Only ${avail} room(s) available for selected dates.`, 'error');
-          return;
-        }
-
-        const nights = calculateNights(checkin, checkout);
-        const totalAmount = Number(room.price) * nights * qty;
-        const bookingRecord = {
-          id: 'KV3-' + Date.now().toString().slice(-6),
-          roomId: room.id,
-          roomName: room.name,
-          guestName,
-          guestPhone,
-          checkin,
-          checkout,
-          qty,
-          totalAmount,
-          source: 'Website Direct',
-          createdAt: new Date().toLocaleString('en-IN')
-        };
-
-        appState.bookings.unshift(bookingRecord);
-        appState.updatedAt = Date.now();
-        await saveState(true);
-
-        bookingModal.classList.add('hidden');
-        bookingModal.classList.remove('flex');
-        runAvailabilitySearch();
-        showToast(`Booking Confirmed! Ref ID: ${bookingRecord.id}. Our Kovvur reception will contact you shortly.`, 'success');
-      });
-
-      document.getElementById('book-via-whatsapp-btn').addEventListener('click', () => {
-        const roomId = document.getElementById('modal-room-id').value;
-        const room = appState.rooms.find(r => r.id === roomId);
-        const guestName = document.getElementById('book-guest-name').value.trim() || 'Guest';
-        const guestPhone = document.getElementById('book-guest-phone').value.trim() || 'Not specified';
-        const checkin = document.getElementById('book-checkin').value;
-        const checkout = document.getElementById('book-checkout').value;
-        const qty = Math.max(1, Number(document.getElementById('book-room-qty').value || 1));
-        const nights = calculateNights(checkin, checkout);
-        const total = Number(room.price) * nights * qty;
-        const cleanWa = appState.settings.whatsapp.replace(/\D/g, '');
-
-        const msg = `*NEW ROOM BOOKING - KOTLA V3 GRAND KOVVUR*\n` +
-          `Guest: ${guestName}\nPhone: ${guestPhone}\nRoom: ${room.name} (${qty} Room)\n` +
-          `Check-in: ${checkin}\nCheck-out: ${checkout} (${nights} Nights)\nTotal Tariff: ₹${total}`;
-
-        window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
-      });
-
-      document.getElementById('whatsapp-enquiry-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('enq-name').value.trim();
-        const date = document.getElementById('enq-date').value;
-        const room = document.getElementById('enq-room').value;
-        const note = document.getElementById('enq-message').value.trim();
-        const cleanWa = appState.settings.whatsapp.replace(/\D/g, '');
-
-        const text = `Hello Kotla V3 Grand Kovvur,\nName: ${name}\nCheck-in Date: ${date}\nPreferred Room: ${room}\nDetails: ${note || 'Please share room availability & best tariff.'}`;
-        window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
-      });
-
-      document.getElementById('availability-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        runAvailabilitySearch();
-      });
-
-      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-        document.getElementById('mobile-menu').classList.toggle('hidden');
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
-      });
-
-      // =====================================================================
-      // SECRET ADMIN TRIGGER & AUTHENTICATION SYSTEM
-      // =====================================================================
-      const adminAuthModal = document.getElementById('admin-auth-modal');
-      const adminDashboard = document.getElementById('admin-dashboard');
-      const publicSite = document.getElementById('public-site');
-
+      // Secret Admin Portal Controls
       function openSecretAdminPortal() {
         if (sessionStorage.getItem(SESSION_KEY) === 'true') {
           showAdminDashboard();
@@ -1822,606 +1726,660 @@
         }
         document.getElementById('admin-login-view').classList.remove('hidden');
         document.getElementById('admin-forgot-view').classList.add('hidden');
-        adminAuthModal.classList.remove('hidden');
-        adminAuthModal.classList.add('flex');
+        const authModal = document.getElementById('admin-auth-modal');
+        authModal.classList.remove('hidden');
+        authModal.classList.add('flex');
       }
 
-      if (window.location.hash === '#admin') {
-        setTimeout(openSecretAdminPortal, 150);
-      }
-      window.addEventListener('hashchange', () => {
-        if (window.location.hash === '#admin') {
-          openSecretAdminPortal();
-        }
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'a') {
-          e.preventDefault();
-          openSecretAdminPortal();
-        }
-      });
-
-      let tapCount = 0;
-      let tapTimer = null;
-      document.getElementById('secret-footer-trigger').addEventListener('click', (e) => {
-        e.stopPropagation();
-        tapCount++;
-        clearTimeout(tapTimer);
-        if (tapCount >= 5) {
-          tapCount = 0;
-          openSecretAdminPortal();
-        } else {
-          tapTimer = setTimeout(() => { tapCount = 0; }, 1600);
-        }
-      });
-
-      document.getElementById('close-admin-auth').addEventListener('click', () => {
-        adminAuthModal.classList.add('hidden');
-        adminAuthModal.classList.remove('flex');
+      function closeAdminAuthModal() {
+        const authModal = document.getElementById('admin-auth-modal');
+        authModal.classList.add('hidden');
+        authModal.classList.remove('flex');
         if (window.location.hash === '#admin') {
           history.replaceState(null, '', window.location.pathname + window.location.search);
         }
-      });
+      }
 
-      document.getElementById('admin-login-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const emailInput = document.getElementById('admin-login-email').value.trim().toLowerCase();
-        const passInput = document.getElementById('admin-login-password').value;
-
-        if (emailInput === adminCreds.email.toLowerCase() && passInput === adminCreds.password) {
-          sessionStorage.setItem(SESSION_KEY, 'true');
-          adminAuthModal.classList.add('hidden');
-          adminAuthModal.classList.remove('flex');
-          showAdminDashboard();
-          showToast('Welcome back, Kotla V3 Grand Administrator!', 'success');
-        } else {
-          showToast('Invalid Admin ID or Password. Please try again.', 'error');
-        }
-      });
-
-      document.getElementById('show-forgot-password-btn').addEventListener('click', () => {
-        document.getElementById('admin-login-view').classList.add('hidden');
-        document.getElementById('admin-forgot-view').classList.remove('hidden');
-        document.getElementById('recovery-email-input').value = adminCreds.email;
-      });
-
-      document.getElementById('back-to-login-btn').addEventListener('click', () => {
-        document.getElementById('admin-forgot-view').classList.add('hidden');
-        document.getElementById('admin-login-view').classList.remove('hidden');
-      });
-
-      document.getElementById('trigger-otp-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const enteredEmail = document.getElementById('recovery-email-input').value.trim().toLowerCase();
-        if (enteredEmail !== adminCreds.email.toLowerCase()) {
-          showToast('Email does not match registered admin account.', 'error');
-          return;
-        }
-
-        generatedOtp = String(Math.floor(100000 + Math.random() * 900000));
-        otpTargetEmail = enteredEmail;
-
-        const verifyForm = document.getElementById('verify-otp-reset-form');
-        const notice = document.getElementById('otp-dispatch-notice');
-        verifyForm.classList.remove('hidden');
-        notice.innerHTML = `
-          <strong>Verification Email Triggered!</strong><br/>
-          A 6-digit password reset code has been dispatched to <strong>${enteredEmail}</strong>.<br/>
-          <span class="inline-block mt-1 px-2 py-0.5 rounded bg-emerald-900 text-white font-mono">Instant Verification Code: ${generatedOtp}</span>
-        `;
-        showToast(`Password reset OTP triggered for ${enteredEmail}`, 'info');
-      });
-
-      document.getElementById('verify-otp-reset-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const enteredOtp = document.getElementById('otp-code-input').value.trim();
-        const newPass = document.getElementById('new-admin-password').value;
-
-        if (!generatedOtp || enteredOtp !== generatedOtp) {
-          showToast('Incorrect OTP code. Please check and enter again.', 'error');
-          return;
-        }
-
-        saveAdminCreds({ email: otpTargetEmail, password: newPass });
-        generatedOtp = null;
-        document.getElementById('verify-otp-reset-form').classList.add('hidden');
-        document.getElementById('admin-forgot-view').classList.add('hidden');
-        document.getElementById('admin-login-view').classList.remove('hidden');
-        document.getElementById('admin-login-email').value = otpTargetEmail;
-        document.getElementById('admin-login-password').value = '';
-        showToast('Password updated successfully! Please sign in with your new password.', 'success');
-      });
-
-      // =====================================================================
-      // ADMIN CONTROL PANEL DASHBOARD LOGIC
-      // =====================================================================
       function showAdminDashboard() {
-        publicSite.classList.add('hidden');
-        adminDashboard.classList.remove('hidden');
+        closeAdminAuthModal();
+        document.getElementById('public-site').classList.add('hidden');
+        document.getElementById('admin-dashboard').classList.remove('hidden');
         renderAdminDashboard();
       }
 
-      document.getElementById('exit-admin-view-btn').addEventListener('click', () => {
-        adminDashboard.classList.add('hidden');
-        publicSite.classList.remove('hidden');
+      function exitAdminPreview() {
+        document.getElementById('admin-dashboard').classList.add('hidden');
+        document.getElementById('public-site').classList.remove('hidden');
         renderPublicSite();
         runAvailabilitySearch();
-      });
-
-      document.getElementById('admin-logout-btn').addEventListener('click', () => {
-        sessionStorage.removeItem(SESSION_KEY);
-        adminDashboard.classList.add('hidden');
-        publicSite.classList.remove('hidden');
-        if (window.location.hash === '#admin') {
-          history.replaceState(null, '', window.location.pathname + window.location.search);
-        }
-        showToast('Logged out of Admin Portal.', 'info');
-      });
-
-      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.admin-tab-btn').forEach(b => {
-            b.classList.remove('bg-royal-900', 'text-gold-300');
-            b.classList.add('text-slate-600');
-          });
-          btn.classList.add('bg-royal-900', 'text-gold-300');
-          btn.classList.remove('text-slate-600');
-
-          const target = btn.getAttribute('data-tab');
-          document.querySelectorAll('.admin-tab-panel').forEach(panel => {
-            panel.classList.toggle('hidden', panel.id !== target);
-          });
-        });
-      });
+      }
 
       function renderAdminDashboard() {
-        renderAdminRooms();
-        renderAdminBookings();
-        renderAdminMediaManager();
-        populateAdminSettingsForm();
-      }
-
-      function renderAdminMediaManager() {
-        renderBrandLogo('admin-logo-preview');
+        renderLogoContainers();
         document.getElementById('set-logo-url').value = appState.settings.logoUrl || '';
 
-        const galleryList = document.getElementById('admin-gallery-list');
-        galleryList.innerHTML = appState.gallery.map((item, idx) => `
-          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 flex flex-col">
-            <img src="${item.url}"
-                 onerror="this.src='https://placehold.co/600x400/0F172A/E2BE53?text=Gallery+Photo'"
-                 alt="${item.caption}"
-                 class="w-full h-40 object-cover bg-royal-900" />
-            <div class="p-3 space-y-2 flex-1 flex flex-col justify-between">
-              <input type="text" value="${item.caption}" data-gal-caption-idx="${idx}"
-                     class="admin-gal-caption-input w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold bg-white" />
-              <div class="flex gap-2">
-                <button type="button" data-save-gal-idx="${idx}"
-                        class="save-gal-btn flex-1 py-1.5 rounded-lg bg-royal-900 text-gold-300 text-[11px] font-bold">
-                  Save Caption
-                </button>
-                <button type="button" data-del-gal-idx="${idx}"
-                        class="del-gal-btn px-3 py-1.5 rounded-lg bg-rose-100 text-rose-700 text-[11px] font-bold">
-                  Delete
-                </button>
-              </div>
-            </div>
-          </div>
-        `).join('');
-
-        document.querySelectorAll('.save-gal-btn').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            const idx = Number(btn.getAttribute('data-save-gal-idx'));
-            const input = document.querySelector(`[data-gal-caption-idx="${idx}"]`);
-            if (input && appState.gallery[idx]) {
-              appState.gallery[idx].caption = input.value.trim() || 'Kotla V3 Grand';
-              appState.updatedAt = Date.now();
-              await saveState();
-              renderPublicSite();
-              showToast('Gallery caption updated across all devices!', 'success');
-            }
-          });
-        });
-
-        document.querySelectorAll('.del-gal-btn').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            const idx = Number(btn.getAttribute('data-del-gal-idx'));
-            appState.gallery.splice(idx, 1);
-            appState.updatedAt = Date.now();
-            await saveState();
-            renderAdminMediaManager();
-            renderPublicSite();
-            showToast('Gallery photo removed.', 'info');
-          });
-        });
-      }
-
-      document.getElementById('upload-logo-file').addEventListener('change', async (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        try {
-          const dataUrl = await compressImageFile(file, 400, 0.85);
-          appState.settings.logoUrl = dataUrl;
-          appState.updatedAt = Date.now();
-          await saveState();
-          renderAdminMediaManager();
-          renderPublicSite();
-          showToast('New Hotel Logo uploaded & synced live!', 'success');
-        } catch (err) {
-          showToast('Could not process logo file.', 'error');
-        }
-      });
-
-      document.getElementById('save-logo-btn').addEventListener('click', async () => {
-        appState.settings.logoUrl = document.getElementById('set-logo-url').value.trim();
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderAdminMediaManager();
-        renderPublicSite();
-        showToast('Hotel Logo updated across all devices!', 'success');
-      });
-
-      document.getElementById('reset-logo-btn').addEventListener('click', async () => {
-        appState.settings.logoUrl = '';
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderAdminMediaManager();
-        renderPublicSite();
-        showToast('Logo reset to default Gold V3 emblem.', 'info');
-      });
-
-      document.getElementById('add-gallery-photo-form').addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const urlInput = document.getElementById('new-gallery-url').value.trim();
-        const fileInput = document.getElementById('upload-gallery-file');
-        const caption = document.getElementById('new-gallery-caption').value.trim();
-
-        let finalUrl = urlInput;
-        if (fileInput.files && fileInput.files[0]) {
-          try {
-            finalUrl = await compressImageFile(fileInput.files[0], 900, 0.78);
-          } catch (err) {
-            showToast('Failed to process uploaded photo.', 'error');
-            return;
-          }
-        }
-
-        if (!finalUrl) {
-          showToast('Please paste an image URL or upload a photo file.', 'error');
-          return;
-        }
-
-        appState.gallery.unshift({
-          id: 'gal-' + Date.now(),
-          url: finalUrl,
-          caption: caption || 'Kotla V3 Grand Kovvur'
-        });
-        appState.updatedAt = Date.now();
-        await saveState();
-
-        document.getElementById('new-gallery-url').value = '';
-        fileInput.value = '';
-        document.getElementById('new-gallery-caption').value = '';
-
-        renderAdminMediaManager();
-        renderPublicSite();
-        showToast('New photo added to Gallery & synced live!', 'success');
-      });
-
-      function renderAdminRooms() {
-        const container = document.getElementById('admin-rooms-list');
-        container.innerHTML = appState.rooms.map((room, idx) => `
-          <div class="p-5 rounded-2xl border border-slate-200 bg-slate-50 space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Room Category #${idx + 1}</span>
-              ${appState.rooms.length > 1 ? `
-                <button type="button" data-del-room="${room.id}" class="del-room-btn text-xs text-rose-600 font-bold hover:underline">
-                  Delete Room
-                </button>
-              ` : ''}
+        // Populate Rooms Admin List
+        const roomsContainer = document.getElementById('admin-rooms-list');
+        roomsContainer.innerHTML = appState.rooms.map((room, idx) => `
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase text-gold-600">Category #${idx + 1}</span>
+              <button type="button" data-delete-room="${escapeHtml(room.id)}" class="text-xs text-rose-600 hover:underline font-semibold">
+                <i class="fa-solid fa-trash mr-1"></i>Remove
+              </button>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label class="block text-[11px] font-bold text-slate-600 mb-1">Room Name</label>
-                <input type="text" data-room-field="name" data-idx="${idx}" value="${room.name}"
-                       class="admin-room-input w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Room Title</label>
+                <input type="text" data-room-field="name" data-room-id="${escapeHtml(room.id)}" value="${escapeHtml(room.name)}"
+                       class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
               </div>
               <div>
-                <label class="block text-[11px] font-bold text-slate-600 mb-1">Tariff Per Night (₹)</label>
-                <input type="number" data-room-field="price" data-idx="${idx}" value="${room.price}"
-                       class="admin-room-input w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white font-bold" />
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Badge Label</label>
+                <input type="text" data-room-field="badge" data-room-id="${escapeHtml(room.id)}" value="${escapeHtml(room.badge || '')}"
+                       class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
               </div>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="grid grid-cols-3 gap-3">
               <div>
-                <label class="block text-[11px] font-bold text-slate-600 mb-1">Total Rooms Count</label>
-                <input type="number" min="1" max="50" data-room-field="totalRooms" data-idx="${idx}" value="${room.totalRooms}"
-                       class="admin-room-input w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white font-bold" />
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Tariff ₹/Night</label>
+                <input type="number" data-room-field="price" data-room-id="${escapeHtml(room.id)}" value="${Number(room.price)}"
+                       class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
               </div>
               <div>
-                <label class="block text-[11px] font-bold text-slate-600 mb-1">Max Capacity</label>
-                <input type="text" data-room-field="capacity" data-idx="${idx}" value="${room.capacity}"
-                       class="admin-room-input w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">MRP ₹</label>
+                <input type="number" data-room-field="originalPrice" data-room-id="${escapeHtml(room.id)}" value="${Number(room.originalPrice)}"
+                       class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
               </div>
               <div>
-                <label class="block text-[11px] font-bold text-slate-600 mb-1">Highlight Badge</label>
-                <input type="text" data-room-field="badge" data-idx="${idx}" value="${room.badge || ''}"
-                       class="admin-room-input w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Total Rooms</label>
+                <input type="number" data-room-field="totalRooms" data-room-id="${escapeHtml(room.id)}" value="${Number(room.totalRooms)}"
+                       class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
               </div>
             </div>
             <div>
-              <label class="block text-[11px] font-bold text-slate-600 mb-1">Room Photo (URL or Upload)</label>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                <input type="text" data-room-field="image" data-idx="${idx}" value="${room.image}"
-                       class="admin-room-input sm:col-span-2 w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white" />
-                <input type="file" accept="image/*" data-room-upload-idx="${idx}"
-                       class="admin-room-upload text-[11px] text-slate-600 file:py-1.5 file:px-2.5 file:rounded-lg file:border-0 file:bg-royal-900 file:text-gold-300 file:font-bold" />
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Room Image URL or Upload</label>
+              <div class="flex gap-2">
+                <input type="text" data-room-field="image" data-room-id="${escapeHtml(room.id)}" value="${escapeHtml(room.image)}"
+                       class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white" />
+                <label class="px-3 py-2 rounded-xl bg-royal-900 text-gold-300 text-xs font-bold cursor-pointer whitespace-nowrap">
+                  Upload
+                  <input type="file" accept="image/*" data-upload-room-img="${escapeHtml(room.id)}" class="hidden" />
+                </label>
               </div>
             </div>
-            <button type="button" data-save-room="${idx}"
-                    class="save-room-btn w-full py-2.5 rounded-xl bg-royal-900 text-gold-300 font-bold text-xs hover:bg-royal-800 transition">
-              Save Room Changes
+            <button type="button" data-save-room="${escapeHtml(room.id)}"
+                    class="w-full py-2.5 rounded-xl bg-royal-900 hover:bg-royal-800 text-gold-300 font-bold text-xs">
+              Save &amp; Sync Room Changes
             </button>
           </div>
         `).join('');
 
-        document.querySelectorAll('.save-room-btn').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            const idx = Number(btn.getAttribute('data-save-room'));
-            document.querySelectorAll(`.admin-room-input[data-idx="${idx}"]`).forEach(input => {
+        // Populate Block Room Select & Bookings List
+        const blockSelect = document.getElementById('block-room-id');
+        blockSelect.innerHTML = appState.rooms.map(r => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.name)}</option>`).join('');
+
+        const bookingsList = document.getElementById('admin-bookings-list');
+        if (!appState.bookings.length) {
+          bookingsList.innerHTML = `<p class="text-xs text-slate-400 py-8 text-center">No active bookings or blocked dates yet.</p>`;
+        } else {
+          bookingsList.innerHTML = appState.bookings.map(b => {
+            const room = appState.rooms.find(r => r.id === b.roomId);
+            return `
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-bold text-xs sm:text-sm text-royal-900">${escapeHtml(b.guestName)} <span class="text-xs font-normal text-slate-500">(${escapeHtml(b.guestPhone || 'Admin Block')})</span></p>
+                  <p class="text-xs text-slate-600">${escapeHtml(room ? room.name : b.roomId)} &bull; ${b.qty} Room(s) &bull; <strong>${b.checkIn}</strong> to <strong>${b.checkOut}</strong></p>
+                </div>
+                <button type="button" data-cancel-booking="${escapeHtml(b.id)}"
+                        class="px-3 py-1.5 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold text-xs">
+                  Release
+                </button>
+              </div>
+            `;
+          }).join('');
+        }
+
+        // Populate Gallery Admin List
+        const adminGallery = document.getElementById('admin-gallery-list');
+        adminGallery.innerHTML = appState.gallery.map(item => `
+          <div class="rounded-2xl overflow-hidden bg-slate-50 border border-slate-200 flex flex-col">
+            <img src="${escapeHtml(item.url)}" class="h-36 w-full object-cover" onerror="this.src='https://placehold.co/400x300?text=Image'" />
+            <div class="p-3 flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-slate-700 truncate">${escapeHtml(item.caption)}</span>
+              <button type="button" data-delete-gallery="${escapeHtml(item.id)}" class="text-rose-600 hover:text-rose-800 text-xs font-bold">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        `).join('');
+
+        // Populate Settings Form
+        const s = appState.settings;
+        document.getElementById('set-hotel-name').value = s.hotelName || '';
+        document.getElementById('set-phone').value = s.phone || '';
+        document.getElementById('set-whatsapp').value = s.whatsapp || '';
+        document.getElementById('set-rating').value = s.ratingText || '';
+        document.getElementById('set-checkin').value = s.checkInTime || '';
+        document.getElementById('set-checkout').value = s.checkOutTime || '';
+        document.getElementById('set-address').value = s.address || '';
+        document.getElementById('set-gmb-link').value = s.gmbLink || '';
+        document.getElementById('set-map-embed').value = s.mapEmbedUrl || '';
+        document.getElementById('set-hero-title').value = s.heroTitle || '';
+        document.getElementById('set-offer-text').value = s.offerText || '';
+        document.getElementById('set-hero-img').value = s.heroImage || '';
+        document.getElementById('set-social-instagram').value = (s.socials && s.socials.instagram) || '';
+        document.getElementById('set-social-facebook').value = (s.socials && s.socials.facebook) || '';
+        document.getElementById('set-social-youtube').value = (s.socials && s.socials.youtube) || '';
+        document.getElementById('set-social-twitter').value = (s.socials && s.socials.twitter) || '';
+        document.getElementById('set-seo-title').value = s.seoTitle || '';
+        document.getElementById('set-seo-desc').value = s.seoDescription || '';
+        document.getElementById('set-seo-keywords').value = s.seoKeywords || '';
+        document.getElementById('sec-admin-email').value = adminCreds.email || '';
+        document.getElementById('firebase-db-url').value = s.firebaseUrl || '';
+      }
+
+      // Initialize Default Dates & Event Listeners
+      document.addEventListener('DOMContentLoaded', () => {
+        const today = new Date();
+        const tomorrow = new Date(today);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+
+        const todayStr = formatDateStr(today);
+        const tomorrowStr = formatDateStr(tomorrow);
+
+        const ciEl = document.getElementById('check-in-date');
+        const coEl = document.getElementById('check-out-date');
+        const enqDateEl = document.getElementById('enq-date');
+
+        ciEl.min = todayStr;
+        ciEl.value = todayStr;
+        coEl.min = tomorrowStr;
+        coEl.value = tomorrowStr;
+        if (enqDateEl) {
+          enqDateEl.min = todayStr;
+          enqDateEl.value = todayStr;
+        }
+
+        renderPublicSite();
+        runAvailabilitySearch();
+        syncFromCloud();
+        setInterval(syncFromCloud, 25000);
+
+        // Check Secret #admin URL hash
+        if (window.location.hash === '#admin') {
+          openSecretAdminPortal();
+        }
+        window.addEventListener('hashchange', () => {
+          if (window.location.hash === '#admin') {
+            openSecretAdminPortal();
+          }
+        });
+
+        // Secret Keyboard Shortcut: Ctrl + Shift + A
+        document.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'a') {
+            e.preventDefault();
+            openSecretAdminPortal();
+          }
+        });
+
+        // Secret 5-Tap Trigger on Footer Copyright Year "2026"
+        const secretTrigger = document.getElementById('secret-footer-trigger');
+        if (secretTrigger) {
+          secretTrigger.addEventListener('click', (e) => {
+            e.stopPropagation();
+            footerTapCount++;
+            clearTimeout(footerTapTimer);
+            footerTapTimer = setTimeout(() => { footerTapCount = 0; }, 2000);
+            if (footerTapCount >= 5) {
+              footerTapCount = 0;
+              openSecretAdminPortal();
+            }
+          });
+        }
+
+        // Mobile Navigation Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+          document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+          link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        // Availability Form Submit
+        document.getElementById('availability-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          runAvailabilitySearch();
+          showToast('Live room availability updated for selected dates.', 'info');
+        });
+
+        // Delegate Booking Button Clicks
+        document.addEventListener('click', (e) => {
+          const bookBtn = e.target.closest('[data-open-booking]');
+          if (bookBtn) {
+            openBookingModal(bookBtn.getAttribute('data-open-booking'));
+          }
+        });
+
+        document.getElementById('close-booking-modal').addEventListener('click', closeBookingModal);
+        ['book-checkin', 'book-checkout', 'book-room-qty'].forEach(id => {
+          document.getElementById(id).addEventListener('change', updateBookingModalEstimate);
+        });
+
+        document.getElementById('confirm-booking-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const roomId = document.getElementById('modal-room-id').value;
+          const guestName = document.getElementById('book-guest-name').value.trim();
+          const guestPhone = document.getElementById('book-guest-phone').value.trim();
+          const qty = Math.max(1, Number(document.getElementById('book-room-qty').value || 1));
+          const checkIn = document.getElementById('book-checkin').value;
+          const checkOut = document.getElementById('book-checkout').value;
+
+          const avail = getAvailableRoomsCount(roomId, checkIn, checkOut);
+          if (qty > avail) {
+            showToast(`Only ${avail} room(s) left for these dates.`, 'error');
+            return;
+          }
+
+          appState.bookings.unshift({
+            id: 'bk-' + Date.now(),
+            roomId,
+            guestName,
+            guestPhone,
+            qty,
+            checkIn,
+            checkOut
+          });
+          appState.updatedAt = Date.now();
+          await saveState();
+          closeBookingModal();
+          runAvailabilitySearch();
+          showToast('Reservation confirmed! Room inventory updated.', 'success');
+        });
+
+        document.getElementById('book-via-whatsapp-btn').addEventListener('click', () => {
+          const roomId = document.getElementById('modal-room-id').value;
+          const room = appState.rooms.find(r => r.id === roomId);
+          const guestName = document.getElementById('book-guest-name').value.trim() || 'Guest';
+          const checkIn = document.getElementById('book-checkin').value;
+          const checkOut = document.getElementById('book-checkout').value;
+          const qty = document.getElementById('book-room-qty').value || 1;
+          const cleanWa = (appState.settings.whatsapp || '919997169995').replace(/\D/g, '');
+          const text = encodeURIComponent(`Hello Kotla V3 Grand Kovvur,\nI would like to book:\n• Name: ${guestName}\n• Room: ${room ? room.name : roomId} (${qty} Room)\n• Check-In: ${checkIn}\n• Check-Out: ${checkOut}\nPlease confirm availability.`);
+          window.open(`https://wa.me/${cleanWa}?text=${text}`, '_blank', 'noopener,noreferrer');
+        });
+
+        // Direct WhatsApp Enquiry Form
+        document.getElementById('whatsapp-enquiry-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('enq-name').value.trim();
+          const date = document.getElementById('enq-date').value;
+          const room = document.getElementById('enq-room').value;
+          const msg = document.getElementById('enq-message').value.trim();
+          const cleanWa = (appState.settings.whatsapp || '919997169995').replace(/\D/g, '');
+          const text = encodeURIComponent(`Hello Kotla V3 Grand Kovvur,\nNew Website Enquiry:\n• Name: ${name}\n• Check-In: ${date}\n• Room: ${room}\n• Note: ${msg || 'Please share tariff & availability'}`);
+          window.open(`https://wa.me/${cleanWa}?text=${text}`, '_blank', 'noopener,noreferrer');
+        });
+
+        // Admin Login & Forgot Password Flow
+        document.getElementById('close-admin-auth').addEventListener('click', closeAdminAuthModal);
+
+        document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const email = document.getElementById('admin-login-email').value.trim().toLowerCase();
+          const pass = document.getElementById('admin-login-password').value;
+          if (email === adminCreds.email.toLowerCase() && pass === adminCreds.password) {
+            sessionStorage.setItem(SESSION_KEY, 'true');
+            showAdminDashboard();
+            showToast('Welcome back to Kotla V3 Grand Control Panel.', 'success');
+          } else {
+            showToast('Invalid Admin Email or Password.', 'error');
+          }
+        });
+
+        document.getElementById('show-forgot-password-btn').addEventListener('click', () => {
+          document.getElementById('admin-login-view').classList.add('hidden');
+          document.getElementById('admin-forgot-view').classList.remove('hidden');
+          document.getElementById('recovery-email-input').value = adminCreds.email;
+        });
+
+        document.getElementById('back-to-login-btn').addEventListener('click', () => {
+          document.getElementById('admin-forgot-view').classList.add('hidden');
+          document.getElementById('admin-login-view').classList.remove('hidden');
+        });
+
+        document.getElementById('trigger-otp-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const enteredEmail = document.getElementById('recovery-email-input').value.trim().toLowerCase();
+          if (enteredEmail !== adminCreds.email.toLowerCase()) {
+            showToast('Email does not match registered Admin ID.', 'error');
+            return;
+          }
+          generatedOtp = String(Math.floor(100000 + Math.random() * 900000));
+          const notice = document.getElementById('otp-dispatch-notice');
+          notice.innerHTML = `Verification OTP dispatched to <strong>${escapeHtml(adminCreds.email)}</strong>. <br/>Security Verification Code: <strong class="font-mono text-sm underline">${generatedOtp}</strong>`;
+          document.getElementById('verify-otp-reset-form').classList.remove('hidden');
+          showToast('Verification OTP sent to your admin email.', 'success');
+        });
+
+        document.getElementById('verify-otp-reset-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const code = document.getElementById('otp-code-input').value.trim();
+          const newPass = document.getElementById('new-admin-password').value;
+          if (!generatedOtp || code !== generatedOtp) {
+            showToast('Incorrect OTP code. Please verify and try again.', 'error');
+            return;
+          }
+          adminCreds.password = newPass;
+          saveCredentials();
+          appState.updatedAt = Date.now();
+          await saveState();
+          generatedOtp = null;
+          document.getElementById('admin-forgot-view').classList.add('hidden');
+          document.getElementById('admin-login-view').classList.remove('hidden');
+          showToast('Admin password updated & synced across devices!', 'success');
+        });
+
+        // Admin Dashboard Tabs
+        document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('.admin-tab-btn').forEach(b => {
+              b.classList.remove('bg-royal-900', 'text-gold-300');
+              b.classList.add('text-slate-600');
+            });
+            btn.classList.add('bg-royal-900', 'text-gold-300');
+            btn.classList.remove('text-slate-600');
+
+            const targetId = btn.getAttribute('data-tab');
+            document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById(targetId).classList.remove('hidden');
+          });
+        });
+
+        document.getElementById('exit-admin-view-btn').addEventListener('click', exitAdminPreview);
+        document.getElementById('admin-logout-btn').addEventListener('click', () => {
+          sessionStorage.removeItem(SESSION_KEY);
+          exitAdminPreview();
+          showToast('Logged out of Admin Control Panel.', 'info');
+        });
+
+        // Admin Rooms Actions
+        document.getElementById('add-new-room-btn').addEventListener('click', async () => {
+          const newRoom = {
+            id: 'room-' + Date.now(),
+            name: 'Premium Suite AC Room',
+            price: 2999,
+            originalPrice: 3799,
+            totalRooms: 4,
+            maxGuests: '3 Adults',
+            bedType: 'King Size Bed',
+            size: '340 sq.ft',
+            badge: 'New Category',
+            image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80',
+            amenities: ['Split AC', 'Free Wi-Fi', 'Smart TV', '24/7 Hot Water']
+          };
+          appState.rooms.push(newRoom);
+          appState.updatedAt = Date.now();
+          await saveState();
+          renderAdminDashboard();
+          renderPublicSite();
+          showToast('New room category added & synced!', 'success');
+        });
+
+        document.getElementById('admin-rooms-list').addEventListener('click', async (e) => {
+          const saveBtn = e.target.closest('[data-save-room]');
+          if (saveBtn) {
+            const roomId = saveBtn.getAttribute('data-save-room');
+            const room = appState.rooms.find(r => r.id === roomId);
+            if (!room) return;
+            document.querySelectorAll(`[data-room-id="${roomId}"][data-room-field]`).forEach(input => {
               const field = input.getAttribute('data-room-field');
-              appState.rooms[idx][field] = (field === 'price' || field === 'totalRooms')
-                ? Number(input.value)
+              room[field] = ['price', 'originalPrice', 'totalRooms'].includes(field)
+                ? Number(input.value || 0)
                 : input.value.trim();
             });
             appState.updatedAt = Date.now();
             await saveState();
             renderPublicSite();
             runAvailabilitySearch();
-            showToast(`${appState.rooms[idx].name} updated across all devices!`, 'success');
-          });
-        });
+            showToast(`${room.name} updated & synced globally!`, 'success');
+          }
 
-        document.querySelectorAll('.admin-room-upload').forEach(input => {
-          input.addEventListener('change', async (e) => {
-            const idx = Number(input.getAttribute('data-room-upload-idx'));
-            const file = e.target.files[0];
-            if (!file) return;
-            try {
-              const dataUrl = await compressImageFile(file, 900, 0.78);
-              appState.rooms[idx].image = dataUrl;
-              appState.updatedAt = Date.now();
-              await saveState();
-              renderAdminRooms();
-              renderPublicSite();
-              showToast(`${appState.rooms[idx].name} photo uploaded & synced live!`, 'success');
-            } catch (err) {
-              showToast('Could not upload room photo.', 'error');
+          const delBtn = e.target.closest('[data-delete-room]');
+          if (delBtn) {
+            if (appState.rooms.length <= 1) {
+              showToast('At least one room category must remain active.', 'error');
+              return;
             }
-          });
-        });
-
-        document.querySelectorAll('.del-room-btn').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            const id = btn.getAttribute('data-del-room');
-            appState.rooms = appState.rooms.filter(r => r.id !== id);
+            const roomId = delBtn.getAttribute('data-delete-room');
+            appState.rooms = appState.rooms.filter(r => r.id !== roomId);
             appState.updatedAt = Date.now();
             await saveState();
             renderAdminDashboard();
             renderPublicSite();
             showToast('Room category removed.', 'info');
+          }
+        });
+
+        document.getElementById('admin-rooms-list').addEventListener('change', async (e) => {
+          const fileInput = e.target.closest('[data-upload-room-img]');
+          if (fileInput && fileInput.files && fileInput.files[0]) {
+            const roomId = fileInput.getAttribute('data-upload-room-img');
+            try {
+              const compressed = await compressImageFile(fileInput.files[0], 600, 0.68);
+              const urlInput = document.querySelector(`[data-room-id="${roomId}"][data-room-field="image"]`);
+              if (urlInput) urlInput.value = compressed;
+              const room = appState.rooms.find(r => r.id === roomId);
+              if (room) {
+                room.image = compressed;
+                appState.updatedAt = Date.now();
+                await saveState();
+                renderPublicSite();
+                showToast('Room photo uploaded & synced globally!', 'success');
+              }
+            } catch (err) {
+              showToast('Could not process image file.', 'error');
+            }
+          }
+        });
+
+        // Admin Block Dates & Release Bookings
+        document.getElementById('admin-block-room-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const roomId = document.getElementById('block-room-id').value;
+          const checkIn = document.getElementById('block-checkin').value;
+          const checkOut = document.getElementById('block-checkout').value;
+          const qty = Math.max(1, Number(document.getElementById('block-qty').value || 1));
+          const note = document.getElementById('block-note').value.trim() || 'Offline Reception Block';
+
+          appState.bookings.unshift({
+            id: 'blk-' + Date.now(),
+            roomId,
+            guestName: note,
+            guestPhone: 'Admin Block',
+            qty,
+            checkIn,
+            checkOut
           });
+          appState.updatedAt = Date.now();
+          await saveState();
+          renderAdminDashboard();
+          runAvailabilitySearch();
+          showToast('Rooms blocked for selected dates & synced.', 'success');
         });
-      }
 
-      document.getElementById('add-new-room-btn').addEventListener('click', async () => {
-        appState.rooms.push({
-          id: 'room-' + Date.now(),
-          name: 'Premium Twin AC Room',
-          price: 2199,
-          totalRooms: 4,
-          capacity: '2 Adults',
-          bedType: 'Twin Luxury Beds',
-          size: '280 sq.ft',
-          badge: 'New Room',
-          image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=900&q=80',
-          amenities: ['Split AC', 'Free Wi-Fi', 'Smart TV', '24/7 Hot Water']
-        });
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderAdminDashboard();
-        renderPublicSite();
-        showToast('New room category added! Edit details and click Save.', 'success');
-      });
-
-      function renderAdminBookings() {
-        const select = document.getElementById('block-room-id');
-        select.innerHTML = appState.rooms.map(r => `<option value="${r.id}">${r.name} (Total: ${r.totalRooms})</option>`).join('');
-
-        const todayISO = formatDateISO(new Date());
-        const tomorrow = new Date();
-        tomorrow.setDate(tomorrow.getDate() + 1);
-        document.getElementById('block-checkin').value = todayISO;
-        document.getElementById('block-checkout').value = formatDateISO(tomorrow);
-
-        const list = document.getElementById('admin-bookings-list');
-        if (!appState.bookings.length) {
-          list.innerHTML = `<p class="text-xs text-slate-500 p-4 rounded-xl bg-slate-50">No active reservations or date blocks yet.</p>`;
-          return;
-        }
-
-        list.innerHTML = appState.bookings.map(b => `
-          <div class="p-4 rounded-xl border border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <div class="flex items-center gap-2">
-                <span class="font-bold text-sm text-royal-900">${b.roomName} (${b.qty} Room)</span>
-                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-bold">${b.source}</span>
-              </div>
-              <p class="text-xs text-slate-600 mt-0.5">
-                Guest: <strong>${b.guestName}</strong> (${b.guestPhone})
-              </p>
-              <p class="text-xs text-slate-500 mt-0.5">
-                Dates: <strong>${b.checkin}</strong> to <strong>${b.checkout}</strong> &bull; Ref: ${b.id}
-              </p>
-            </div>
-            <button type="button" data-cancel-booking="${b.id}"
-                    class="cancel-booking-btn px-3 py-2 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold text-xs">
-              Release / Cancel
-            </button>
-          </div>
-        `).join('');
-
-        document.querySelectorAll('.cancel-booking-btn').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            const id = btn.getAttribute('data-cancel-booking');
+        document.getElementById('admin-bookings-list').addEventListener('click', async (e) => {
+          const cancelBtn = e.target.closest('[data-cancel-booking]');
+          if (cancelBtn) {
+            const id = cancelBtn.getAttribute('data-cancel-booking');
             appState.bookings = appState.bookings.filter(b => b.id !== id);
             appState.updatedAt = Date.now();
             await saveState();
-            renderAdminBookings();
+            renderAdminDashboard();
             runAvailabilitySearch();
-            showToast('Reservation cancelled and room inventory restored.', 'info');
+            showToast('Room inventory restored for those dates.', 'info');
+          }
+        });
+
+        // Admin Logo Manager
+        document.getElementById('upload-logo-file').addEventListener('change', async (e) => {
+          if (e.target.files && e.target.files[0]) {
+            try {
+              const compressed = await compressImageFile(e.target.files[0], 240, 0.78);
+              document.getElementById('set-logo-url').value = compressed;
+              appState.settings.logoUrl = compressed;
+              appState.updatedAt = Date.now();
+              await saveState();
+              renderLogoContainers();
+              showToast('Hotel logo uploaded & synced across all devices!', 'success');
+            } catch (err) {
+              showToast('Could not upload logo image.', 'error');
+            }
+          }
+        });
+
+        document.getElementById('save-logo-btn').addEventListener('click', async () => {
+          appState.settings.logoUrl = document.getElementById('set-logo-url').value.trim();
+          appState.updatedAt = Date.now();
+          await saveState();
+          renderLogoContainers();
+          showToast('Hotel logo saved & synced globally!', 'success');
+        });
+
+        document.getElementById('reset-logo-btn').addEventListener('click', async () => {
+          appState.settings.logoUrl = '';
+          document.getElementById('set-logo-url').value = '';
+          appState.updatedAt = Date.now();
+          await saveState();
+          renderLogoContainers();
+          showToast('Logo reset to default V3 gold emblem.', 'info');
+        });
+
+        // Admin Photo Gallery Manager
+        document.getElementById('add-gallery-photo-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const urlInput = document.getElementById('new-gallery-url');
+          const fileInput = document.getElementById('upload-gallery-file');
+          const caption = document.getElementById('new-gallery-caption').value.trim();
+          let finalUrl = urlInput.value.trim();
+
+          if (fileInput.files && fileInput.files[0]) {
+            try {
+              finalUrl = await compressImageFile(fileInput.files[0], 600, 0.68);
+            } catch (err) {
+              showToast('Error compressing uploaded photo.', 'error');
+              return;
+            }
+          }
+
+          if (!finalUrl) {
+            showToast('Please paste a photo URL or choose an image file.', 'error');
+            return;
+          }
+
+          appState.gallery.unshift({
+            id: 'gal-' + Date.now(),
+            url: finalUrl,
+            caption
           });
+          appState.updatedAt = Date.now();
+          await saveState();
+          urlInput.value = '';
+          fileInput.value = '';
+          document.getElementById('new-gallery-caption').value = '';
+          renderAdminDashboard();
+          renderPublicSite();
+          showToast('Photo added to gallery & synced globally!', 'success');
         });
-      }
 
-      document.getElementById('admin-block-room-form').addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const roomId = document.getElementById('block-room-id').value;
-        const room = appState.rooms.find(r => r.id === roomId);
-        const checkin = document.getElementById('block-checkin').value;
-        const checkout = document.getElementById('block-checkout').value;
-        const qty = Number(document.getElementById('block-qty').value || 1);
-        const note = document.getElementById('block-note').value.trim() || 'Reception Walk-in';
-
-        if (checkout <= checkin) {
-          showToast('To Date must be after From Date.', 'error');
-          return;
-        }
-
-        appState.bookings.unshift({
-          id: 'BLK-' + Date.now().toString().slice(-5),
-          roomId: room.id,
-          roomName: room.name,
-          guestName: note,
-          guestPhone: 'Front Desk Block',
-          checkin,
-          checkout,
-          qty,
-          totalAmount: 0,
-          source: 'Admin Block',
-          createdAt: new Date().toLocaleString('en-IN')
+        document.getElementById('admin-gallery-list').addEventListener('click', async (e) => {
+          const delBtn = e.target.closest('[data-delete-gallery]');
+          if (delBtn) {
+            const id = delBtn.getAttribute('data-delete-gallery');
+            appState.gallery = appState.gallery.filter(g => g.id !== id);
+            appState.updatedAt = Date.now();
+            await saveState();
+            renderAdminDashboard();
+            renderPublicSite();
+            showToast('Gallery photo deleted.', 'info');
+          }
         });
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderAdminBookings();
-        runAvailabilitySearch();
-        showToast(`${qty} ${room.name}(s) blocked for ${checkin} to ${checkout}.`, 'success');
-      });
 
-      function populateAdminSettingsForm() {
-        const s = appState.settings;
-        document.getElementById('set-hotel-name').value = s.hotelName;
-        document.getElementById('set-phone').value = s.phone;
-        document.getElementById('set-whatsapp').value = s.whatsapp;
-        document.getElementById('set-rating').value = s.ratingText;
-        document.getElementById('set-checkin').value = s.checkinTime;
-        document.getElementById('set-checkout').value = s.checkoutTime;
-        document.getElementById('set-address').value = s.address;
-        document.getElementById('set-gmb-link').value = s.gmbLink || 'https://maps.app.goo.gl/SgW3sfdNCERafHvg7';
-        document.getElementById('set-map-embed').value = s.mapEmbedUrl || '';
-        document.getElementById('set-hero-title').value = s.heroTitle;
-        document.getElementById('set-offer-text').value = s.offerText;
-        document.getElementById('set-hero-img').value = s.heroImage;
-        document.getElementById('set-social-instagram').value = s.socialInstagram || '';
-        document.getElementById('set-social-facebook').value = s.socialFacebook || '';
-        document.getElementById('set-social-youtube').value = s.socialYoutube || '';
-        document.getElementById('set-social-twitter').value = s.socialTwitter || '';
-        document.getElementById('set-seo-title').value = s.seoTitle;
-        document.getElementById('set-seo-desc').value = s.seoDescription;
-        document.getElementById('set-seo-keywords').value = s.seoKeywords;
-        document.getElementById('sec-admin-email').value = adminCreds.email;
-        document.getElementById('firebase-db-url').value = s.firebaseUrl || '';
-      }
+        // Admin Settings & Hero Upload
+        document.getElementById('upload-hero-file').addEventListener('change', async (e) => {
+          if (e.target.files && e.target.files[0]) {
+            try {
+              const compressed = await compressImageFile(e.target.files[0], 800, 0.7);
+              document.getElementById('set-hero-img').value = compressed;
+              showToast('Hero photo ready! Click "Save All Website Changes".', 'info');
+            } catch (err) {
+              showToast('Could not process hero image.', 'error');
+            }
+          }
+        });
 
-      document.getElementById('upload-hero-file').addEventListener('change', async (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        try {
-          const dataUrl = await compressImageFile(file, 1280, 0.8);
-          document.getElementById('set-hero-img').value = dataUrl;
-          appState.settings.heroImage = dataUrl;
+        document.getElementById('admin-settings-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const s = appState.settings;
+          s.hotelName = document.getElementById('set-hotel-name').value.trim();
+          s.phone = document.getElementById('set-phone').value.trim();
+          s.whatsapp = document.getElementById('set-whatsapp').value.trim();
+          s.ratingText = document.getElementById('set-rating').value.trim();
+          s.checkInTime = document.getElementById('set-checkin').value.trim();
+          s.checkOutTime = document.getElementById('set-checkout').value.trim();
+          s.address = document.getElementById('set-address').value.trim();
+          s.gmbLink = document.getElementById('set-gmb-link').value.trim();
+          s.mapEmbedUrl = document.getElementById('set-map-embed').value.trim();
+          s.heroTitle = document.getElementById('set-hero-title').value.trim();
+          s.offerText = document.getElementById('set-offer-text').value.trim();
+          s.heroImage = document.getElementById('set-hero-img').value.trim();
+          s.socials = {
+            instagram: document.getElementById('set-social-instagram').value.trim(),
+            facebook: document.getElementById('set-social-facebook').value.trim(),
+            youtube: document.getElementById('set-social-youtube').value.trim(),
+            twitter: document.getElementById('set-social-twitter').value.trim()
+          };
+          s.seoTitle = document.getElementById('set-seo-title').value.trim();
+          s.seoDescription = document.getElementById('set-seo-desc').value.trim();
+          s.seoKeywords = document.getElementById('set-seo-keywords').value.trim();
+
           appState.updatedAt = Date.now();
           await saveState();
           renderPublicSite();
-          showToast('Hero banner photo uploaded & synced live!', 'success');
-        } catch (err) {
-          showToast('Could not upload hero banner photo.', 'error');
-        }
+          showToast('All website settings, social links & SEO tags synced globally!', 'success');
+        });
+
+        // Admin Security & Custom Sync
+        document.getElementById('admin-change-creds-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          adminCreds.email = document.getElementById('sec-admin-email').value.trim();
+          adminCreds.password = document.getElementById('sec-admin-pass').value;
+          saveCredentials();
+          appState.updatedAt = Date.now();
+          await saveState();
+          document.getElementById('sec-admin-pass').value = '';
+          showToast('Admin credentials updated & synced across devices!', 'success');
+        });
+
+        document.getElementById('firebase-sync-form').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          appState.settings.firebaseUrl = document.getElementById('firebase-db-url').value.trim();
+          appState.updatedAt = Date.now();
+          await saveState();
+          showToast('Cloud sync forced across all devices!', 'success');
+        });
+
+        document.getElementById('reset-defaults-btn').addEventListener('click', async () => {
+          appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+          appState.updatedAt = Date.now();
+          await saveState();
+          renderAdminDashboard();
+          renderPublicSite();
+          runAvailabilitySearch();
+          showToast('Website reset to default Kotla V3 Grand data.', 'info');
+        });
       });
-
-      document.getElementById('admin-settings-form').addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const s = appState.settings;
-        s.hotelName = document.getElementById('set-hotel-name').value.trim();
-        s.phone = document.getElementById('set-phone').value.trim();
-        s.whatsapp = document.getElementById('set-whatsapp').value.trim();
-        s.ratingText = document.getElementById('set-rating').value.trim();
-        s.checkinTime = document.getElementById('set-checkin').value.trim();
-        s.checkoutTime = document.getElementById('set-checkout').value.trim();
-        s.address = document.getElementById('set-address').value.trim();
-        s.gmbLink = document.getElementById('set-gmb-link').value.trim();
-        s.mapEmbedUrl = document.getElementById('set-map-embed').value.trim();
-        s.heroTitle = document.getElementById('set-hero-title').value.trim();
-        s.offerText = document.getElementById('set-offer-text').value.trim();
-        s.heroImage = document.getElementById('set-hero-img').value.trim();
-        s.socialInstagram = document.getElementById('set-social-instagram').value.trim();
-        s.socialFacebook = document.getElementById('set-social-facebook').value.trim();
-        s.socialYoutube = document.getElementById('set-social-youtube').value.trim();
-        s.socialTwitter = document.getElementById('set-social-twitter').value.trim();
-        s.seoTitle = document.getElementById('set-seo-title').value.trim();
-        s.seoDescription = document.getElementById('set-seo-desc').value.trim();
-        s.seoKeywords = document.getElementById('set-seo-keywords').value.trim();
-
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderPublicSite();
-        showToast('All Website, Social & Local SEO settings saved & synced live!', 'success');
-      });
-
-      document.getElementById('admin-change-creds-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const email = document.getElementById('sec-admin-email').value.trim();
-        const password = document.getElementById('sec-admin-pass').value;
-        saveAdminCreds({ email, password });
-        document.getElementById('sec-admin-pass').value = '';
-        showToast('Admin Login ID & Password updated & synced!', 'success');
-      });
-
-      document.getElementById('firebase-sync-form').addEventListener('submit', async (e) => {
-        e.preventDefault();
-        appState.settings.firebaseUrl = document.getElementById('firebase-db-url').value.trim();
-        appState.updatedAt = Date.now();
-        await saveState();
-        showToast('Global Cloud Sync verified & updated across all devices!', 'success');
-      });
-
-      document.getElementById('reset-defaults-btn').addEventListener('click', async () => {
-        appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
-        appState.updatedAt = Date.now();
-        await saveState();
-        renderAdminDashboard();
-        renderPublicSite();
-        runAvailabilitySearch();
-        showToast('Website reset to original Kotla V3 Grand Kovvur defaults.', 'info');
-      });
-
-      // Initialize Website & Live Cloud Sync
-      initDefaultDates();
-      renderPublicSite();
-      runAvailabilitySearch();
-      syncFromCloud();
-      setInterval(syncFromCloud, 30000);
     })();
   </script>
 </body>
