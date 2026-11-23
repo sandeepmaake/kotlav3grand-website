@@ -140,8 +140,8 @@
     <!-- Hero Banner Section -->
     <section class="relative overflow-hidden border-b border-slate-800">
       <div class="absolute inset-0 z-0">
-        <img id="hero-bg-image" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" alt="Kotla V3 Grand Kovvur" class="w-full h-full object-cover opacity-30" />
-        <div class="absolute inset-0 bg-gradient-to-r from-royal-950 via-royal-950/85 to-royal-950/60"></div>
+        <img id="hero-bg-image" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" alt="Kotla V3 Grand Kovvur" style="opacity:0.30;" class="w-full h-full object-cover transition-opacity duration-200" />
+        <div class="absolute inset-0 bg-gradient-to-r from-royal-950/90 via-royal-950/70 to-royal-950/45"></div>
       </div>
 
       <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-24">
@@ -553,9 +553,19 @@
                 </button>
               </div>
 
-              <div class="pt-3 border-t border-slate-800">
-                <label class="block text-xs text-slate-400 mb-1">Upload Hero Banner Background Photo</label>
-                <input type="file" accept="image/*" onchange="handleHeroUpload(event)" class="text-xs text-slate-300" />
+              <!-- Hero Banner Photo & Opacity Control -->
+              <div class="pt-3 border-t border-slate-800 space-y-3">
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Upload Hero Banner Background Photo</label>
+                  <input type="file" accept="image/*" onchange="handleHeroUpload(event)" class="text-xs text-slate-300" />
+                </div>
+                <div>
+                  <label class="block text-[11px] text-slate-400 mb-1">Hero Background Opacity: <strong id="lbl-hero-opacity" class="text-white">30%</strong></label>
+                  <input type="range" id="set-hero-opacity" min="10" max="100" value="30" oninput="previewHeroOpacity()" class="w-full accent-amber-400" />
+                </div>
+                <button type="button" onclick="saveHeroOpacity()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-royal-gold/40 text-royal-gold font-bold text-xs cursor-pointer">
+                  Save &amp; Sync Hero Opacity
+                </button>
               </div>
             </div>
 
@@ -855,7 +865,7 @@
   <!-- ==================== JAVASCRIPT ENGINE ==================== -->
   <script>
     const FIREBASE_DB_URL = 'https://kotla-v3-grand-default-rtdb.asia-southeast1.firebasedatabase.app/kotla_v3_grand_site.json';
-    const STORAGE_KEY = 'kotla_v3_grand_state_v10';
+    const STORAGE_KEY = 'kotla_v3_grand_state_v11';
 
     const DEFAULT_STATE = {
       updatedAt: 0,
@@ -870,6 +880,7 @@
         logoSizeDesktop: 44,
         brandSizeMobile: 18,
         brandSizeDesktop: 24,
+        heroOpacity: 30,
         ctaLabel: 'Book Stay',
         nav1: 'Check Availability',
         nav2: 'Rooms & Tariff',
@@ -1115,6 +1126,14 @@
       }
     }
 
+    function applyHeroOpacity(opacityPercent) {
+      const val = Math.min(100, Math.max(10, Number(opacityPercent ?? 30)));
+      const heroImg = document.getElementById('hero-bg-image');
+      if (heroImg) {
+        heroImg.style.opacity = (val / 100).toFixed(2);
+      }
+    }
+
     window.addEventListener('resize', () => applyHeaderBrandSizes(appState.settings));
 
     function compressImageFile(file, maxWidth = 650, quality = 0.72) {
@@ -1256,6 +1275,7 @@
 
       const heroImg = document.getElementById('hero-bg-image');
       if (heroImg && s.heroImage) heroImg.src = s.heroImage;
+      applyHeroOpacity(s.heroOpacity ?? 30);
 
       const logoBox = document.getElementById('header-logo-box');
       if (s.logo) {
@@ -1675,6 +1695,20 @@
       alert('Logo & Brand Name sizes saved and synced across all devices!');
     }
 
+    function previewHeroOpacity() {
+      const op = Number(document.getElementById('set-hero-opacity').value || 30);
+      document.getElementById('lbl-hero-opacity').textContent = op + '%';
+      applyHeroOpacity(op);
+    }
+
+    async function saveHeroOpacity() {
+      const op = Number(document.getElementById('set-hero-opacity').value || 30);
+      appState.settings.heroOpacity = op;
+      await saveState(true);
+      renderPublicSite();
+      alert('Hero background opacity (' + op + '%) saved and synced across all devices!');
+    }
+
     async function updateRoomField(idx, field, value) {
       appState.rooms[idx][field] = value;
       await saveState(true);
@@ -1840,6 +1874,10 @@
       document.getElementById('lbl-logo-desk').textContent = (s.logoSizeDesktop || 44) + 'px';
       document.getElementById('lbl-brand-mob').textContent = (s.brandSizeMobile || 18) + 'px';
       document.getElementById('lbl-brand-desk').textContent = (s.brandSizeDesktop || 24) + 'px';
+
+      const opVal = s.heroOpacity ?? 30;
+      document.getElementById('set-hero-opacity').value = opVal;
+      document.getElementById('lbl-hero-opacity').textContent = opVal + '%';
 
       document.getElementById('cnt-top-offer').value = s.topOfferBar || '';
       document.getElementById('cnt-hotel-name').value = s.hotelName || '';
