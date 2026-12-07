@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title id="meta-title">Kotla V3 Grand | Luxury Hotel & Rooms in Kovvur, Andhra Pradesh</title>
-  <link rel="icon" href="/path-to-your-favicon/favicon.png" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='28' fill='%23d4af37'%3EV3%3C/text%3E%3C/svg%3E" />
   <meta name="description" id="meta-desc" content="Book luxury AC rooms & suites at Kotla V3 Grand, Main Road, Kovvur (near Rajahmundry & Godavari Ghat). Best direct website tariff, instant WhatsApp booking & 24/7 service." />
   <meta name="keywords" content="Kotla V3 Grand Kovvur, hotels in Kovvur, luxury rooms near Rajahmundry, Kovvur lodging, best hotel in Kovvur, rooms near Godavari Pushkaram Ghat" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" id="meta-robots" content="index, follow" />
   <link rel="canonical" href="https://www.kotlav3grandkovvur.com/" />
 
   <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="hotel" />
-  <meta property="og:title" content="Kotla V3 Grand | Royal Comfort & Serenity in Kovvur" />
-  <meta property="og:description" content="Experience premium hospitality at Kotla V3 Grand, Main Road, Kovvur. Check live room availability & book directly on WhatsApp." />
+  <meta property="og:title" id="og-title" content="Kotla V3 Grand | Royal Comfort & Serenity in Kovvur" />
+  <meta property="og:description" id="og-desc" content="Experience premium hospitality at Kotla V3 Grand, Main Road, Kovvur. Check live room availability & book directly on WhatsApp." />
   <meta property="og:url" content="https://www.kotlav3grandkovvur.com/" />
 
   <!-- Local Hotel Schema.org JSON-LD -->
@@ -51,9 +51,9 @@
         extend: {
           colors: {
             royal: {
-              950: '#090d16',
-              900: '#0f172a',
-              800: '#1e293b',
+              950: '#070b14',
+              900: '#0d1424',
+              800: '#162038',
               gold: '#d4af37',
               goldLight: '#f3e5ab',
               goldDark: '#b48f22'
@@ -69,13 +69,22 @@
   </script>
 
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #090d16; color: #f8fafc; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #070b14; color: #f8fafc; }
     h1, h2, h3, .font-royal { font-family: 'Cormorant Garamond', Georgia, serif; }
     .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b48f22 100%); }
     .gold-text { background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 60%, #b48f22 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .corp-card {
+      background: linear-gradient(180deg, rgba(16, 24, 42, 0.92) 0%, rgba(10, 15, 28, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.65);
+    }
+    .corp-card:hover {
+      border-color: rgba(212, 175, 55, 0.35);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.8);
+    }
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #090d16; }
-    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+    ::-webkit-scrollbar-track { background: #070b14; }
+    ::-webkit-scrollbar-thumb { background: #26334d; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
     #public-site.boot-pending { opacity: 0; }
     #public-site { transition: opacity 0.16s ease-in; }
@@ -86,30 +95,30 @@
   <!-- ==================== PUBLIC WEBSITE ==================== -->
   <div id="public-site" class="boot-pending">
 
-    <!-- Top Offer Banner Bar -->
-    <div class="bg-gradient-to-r from-royal-950 via-royal-900 to-royal-950 border-b border-royal-gold/30 py-2 px-3 text-center">
-      <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-[11px] sm:text-xs font-medium text-royal-goldLight">
-        <span class="inline-block w-2 h-2 rounded-full bg-royal-gold animate-pulse shrink-0"></span>
+    <!-- Top Executive Offer Bar -->
+    <div class="bg-gradient-to-r from-royal-950 via-royal-900 to-royal-950 border-b border-royal-gold/25 py-2 px-3 text-center">
+      <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-[11px] sm:text-xs font-medium tracking-wide text-royal-goldLight">
+        <span class="inline-block w-1.5 h-1.5 rounded-full bg-royal-gold animate-pulse shrink-0"></span>
         <span id="top-offer-bar-text">✨ Special Direct Booking Offer: Get Up to 15% Instant Discount + Complimentary Wi-Fi &amp; Early Check-in!</span>
       </div>
     </div>
 
-    <!-- Sticky Header & Navigation -->
-    <header class="sticky top-0 z-40 bg-royal-900/95 backdrop-blur-md border-b border-slate-800">
-      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-[64px] sm:min-h-[80px] py-2 flex items-center justify-between gap-2">
+    <!-- Sticky Corporate Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-royal-900/95 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-[66px] sm:min-h-[82px] py-2 flex items-center justify-between gap-2">
         <!-- Brand Logo -->
-        <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0 flex-1 md:flex-initial">
-          <div id="header-logo-box" style="width:36px;height:36px;min-width:36px;min-height:36px;flex-shrink:0;" class="rounded-xl gold-gradient flex items-center justify-center text-royal-950 font-bold text-base sm:text-xl shadow-lg overflow-hidden">
+        <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0 flex-1 md:flex-initial">
+          <div id="header-logo-box" style="width:36px;height:36px;min-width:36px;min-height:36px;flex-shrink:0;" class="rounded-lg gold-gradient flex items-center justify-center text-royal-950 font-bold text-base sm:text-xl shadow-lg overflow-hidden">
             V3
           </div>
           <div class="min-w-0">
-            <div id="header-hotel-name" style="font-size:18px;" class="font-royal font-bold tracking-wide text-white leading-tight break-words">KOTLA V3 GRAND</div>
-            <div id="header-tagline" class="text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.22em] text-royal-gold mt-0.5 leading-snug">Kovvur • Luxury Hospitality</div>
+            <div id="header-hotel-name" style="font-size:18px;" class="font-royal font-bold tracking-wider text-white leading-tight break-words">KOTLA V3 GRAND</div>
+            <div id="header-tagline" class="text-[9px] sm:text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.24em] text-royal-gold mt-0.5 leading-snug">Kovvur • Luxury Hospitality</div>
           </div>
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <nav class="hidden md:flex items-center gap-8 text-[13px] font-medium tracking-wide text-slate-300">
           <a id="nav-link-1" href="#availability" class="hover:text-royal-gold transition">Check Availability</a>
           <a id="nav-link-2" href="#rooms" class="hover:text-royal-gold transition">Rooms &amp; Tariff</a>
           <a id="nav-link-3" href="#amenities" class="hover:text-royal-gold transition">Why Choose Us</a>
@@ -119,17 +128,17 @@
 
         <!-- Header CTA & Mobile Menu Toggle -->
         <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-          <button id="header-cta-btn" onclick="openBookingModal()" class="gold-gradient text-royal-950 font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl shadow-lg hover:opacity-95 transition cursor-pointer whitespace-nowrap">
+          <button id="header-cta-btn" onclick="openBookingModal()" class="gold-gradient text-royal-950 font-bold text-xs sm:text-sm px-4 sm:px-5 py-2 sm:py-2.5 rounded-lg shadow-lg hover:brightness-105 transition cursor-pointer whitespace-nowrap">
             Book Stay
           </button>
-          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-1.5 sm:p-2 rounded-lg border border-slate-700 text-slate-200 hover:text-royal-gold" aria-label="Toggle Menu">
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-1.5 sm:p-2 rounded-lg border border-white/15 text-slate-200 hover:text-royal-gold" aria-label="Toggle Menu">
             <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
           </button>
         </div>
       </div>
 
       <!-- Mobile Dropdown Menu -->
-      <div id="mobile-menu" class="hidden md:hidden bg-royal-900 border-t border-slate-800 px-4 py-4 space-y-3 text-sm">
+      <div id="mobile-menu" class="hidden md:hidden bg-royal-900 border-t border-white/10 px-4 py-4 space-y-3 text-sm">
         <a id="m-nav-link-1" href="#availability" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 hover:text-royal-gold">Check Availability</a>
         <a id="m-nav-link-2" href="#rooms" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 hover:text-royal-gold">Rooms &amp; Tariff</a>
         <a id="m-nav-link-3" href="#amenities" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 hover:text-royal-gold">Why Choose Us</a>
@@ -139,16 +148,16 @@
     </header>
 
     <!-- Hero Banner Section -->
-    <section class="relative overflow-hidden border-b border-slate-800">
+    <section class="relative overflow-hidden border-b border-white/10">
       <div class="absolute inset-0 z-0">
         <img id="hero-bg-image" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" alt="Kotla V3 Grand Kovvur" style="opacity:0.30;" class="w-full h-full object-cover transition-opacity duration-200" />
-        <div class="absolute inset-0 bg-gradient-to-r from-royal-950/90 via-royal-950/70 to-royal-950/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-royal-950/92 via-royal-950/75 to-royal-950/45"></div>
       </div>
 
       <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-24">
         <div class="max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-royal-900/90 border border-royal-gold/40 text-xs text-royal-goldLight mb-6">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-royal-900/90 border border-royal-gold/35 text-xs text-royal-goldLight mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
             <span id="promo-text">Direct Website Booking Offer: Best Tariff Guaranteed + Free Early Check-in (Subject to Availability)</span>
           </div>
 
@@ -160,35 +169,35 @@
             Experience 4.7★ hospitality at Kotla V3 Grand, located on Main Road opposite Alluri Seetha Rama Raju Statue, just minutes from Godavari Pushkaram Ghat &amp; Rajahmundry.
           </p>
 
-          <!-- Trust Badges -->
-          <div class="mt-6 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300">
-            <span id="trust-badge-1" class="bg-slate-900/80 border border-slate-700/80 px-3 py-1.5 rounded-lg">⭐ 4.7/5 Google Rating (170+ Reviews)</span>
-            <span id="trust-badge-2" class="bg-slate-900/80 border border-slate-700/80 px-3 py-1.5 rounded-lg">⚡ 24/7 Power Backup &amp; Lift</span>
-            <span id="trust-badge-3" class="bg-slate-900/80 border border-slate-700/80 px-3 py-1.5 rounded-lg">🅿️ Free Secure Parking</span>
+          <!-- Corporate Trust Indicators -->
+          <div class="mt-7 flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-200">
+            <span id="trust-badge-1" class="bg-royal-900/85 border border-white/10 px-3.5 py-2 rounded-lg">⭐ 4.7/5 Google Rating (170+ Reviews)</span>
+            <span id="trust-badge-2" class="bg-royal-900/85 border border-white/10 px-3.5 py-2 rounded-lg">⚡ 24/7 Power Backup &amp; Lift</span>
+            <span id="trust-badge-3" class="bg-royal-900/85 border border-white/10 px-3.5 py-2 rounded-lg">🅿️ Free Secure Parking</span>
           </div>
         </div>
 
         <!-- Live Date-Based Room Availability Search Widget -->
-        <div id="availability" class="mt-10 bg-royal-900/95 backdrop-blur-md border border-royal-gold/30 rounded-2xl p-5 sm:p-6 shadow-2xl">
-          <div class="flex items-center justify-between mb-4">
-            <h2 id="avail-widget-title" class="font-sans text-sm sm:text-base font-bold text-royal-gold uppercase tracking-wider">Check Real-Time Room Availability by Date</h2>
-            <span id="sync-status-badge" class="text-[11px] text-emerald-400 flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live Sync Active
+        <div id="availability" class="mt-10 corp-card border border-royal-gold/30 rounded-xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-white/10">
+            <h2 id="avail-widget-title" class="font-sans text-xs sm:text-sm font-bold text-royal-gold uppercase tracking-[0.16em]">Check Real-Time Room Availability by Date</h2>
+            <span id="sync-status-badge" class="text-[11px] text-emerald-400 flex items-center gap-1.5 font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live Inventory Synced
             </span>
           </div>
 
           <form id="availability-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             <div>
-              <label class="block text-xs text-slate-400 mb-1.5 font-medium">Check-in Date</label>
-              <input type="date" id="search-checkin" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+              <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">Check-in Date</label>
+              <input type="date" id="search-checkin" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
             </div>
             <div>
-              <label class="block text-xs text-slate-400 mb-1.5 font-medium">Check-out Date</label>
-              <input type="date" id="search-checkout" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+              <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">Check-out Date</label>
+              <input type="date" id="search-checkout" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
             </div>
             <div>
-              <label class="block text-xs text-slate-400 mb-1.5 font-medium">Guests &amp; Rooms</label>
-              <select id="search-guests" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none">
+              <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">Guests &amp; Rooms</label>
+              <select id="search-guests" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none">
                 <option value="1 Adult, 1 Room">1 Adult • 1 Room</option>
                 <option value="2 Adults, 1 Room" selected>2 Adults • 1 Room</option>
                 <option value="3 Adults, 1 Room">3 Adults • 1 Room</option>
@@ -197,20 +206,20 @@
               </select>
             </div>
             <div>
-              <label class="block text-xs text-slate-400 mb-1.5 font-medium">Room Preference</label>
-              <select id="search-room-type" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none">
+              <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">Room Preference</label>
+              <select id="search-room-type" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none">
                 <option value="all">All Room Categories</option>
               </select>
             </div>
             <div class="flex items-end">
-              <button type="submit" class="w-full gold-gradient text-royal-950 font-bold text-sm py-2.5 px-5 rounded-xl shadow-lg hover:opacity-95 transition cursor-pointer">
-                Search Rooms
+              <button type="submit" class="w-full gold-gradient text-royal-950 font-bold text-sm py-2.5 px-5 rounded-lg shadow-lg hover:brightness-105 transition cursor-pointer">
+                Check Availability
               </button>
             </div>
           </form>
 
           <!-- Live Search Result Banner -->
-          <div id="availability-results" class="hidden mt-5 pt-4 border-t border-slate-800"></div>
+          <div id="availability-results" class="hidden mt-5 pt-4 border-t border-white/10"></div>
         </div>
       </div>
     </section>
@@ -218,9 +227,10 @@
     <!-- Rooms & Tariff Showcase -->
     <section id="rooms" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span id="rooms-kicker" class="text-xs uppercase tracking-[0.25em] text-royal-gold font-semibold">Accommodation &amp; Direct Tariff</span>
+        <span id="rooms-kicker" class="text-[11px] uppercase tracking-[0.28em] text-royal-gold font-bold">Accommodation &amp; Direct Tariff</span>
         <h2 id="rooms-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-2">Luxury Rooms &amp; Suites</h2>
-        <p id="rooms-section-subtitle" class="text-slate-400 text-sm sm:text-base mt-3">Spotless interiors, plush bedding, high-speed Wi-Fi, and 24/7 room service. Book directly for zero commission rates.</p>
+        <div class="w-16 h-[2px] gold-gradient mx-auto mt-3 rounded-full"></div>
+        <p id="rooms-section-subtitle" class="text-slate-400 text-sm sm:text-base mt-4">Spotless interiors, plush bedding, high-speed Wi-Fi, and 24/7 room service. Book directly for zero commission rates.</p>
       </div>
 
       <div id="rooms-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -228,13 +238,14 @@
       </div>
     </section>
 
-    <!-- Why Choose Us / Amenities Section -->
-    <section id="amenities" class="py-16 bg-royal-900/60 border-y border-slate-800">
+    <!-- Why Choose Us / Corporate Standards Section -->
+    <section id="amenities" class="py-16 bg-royal-900/50 border-y border-white/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-12">
-          <span id="why-kicker" class="text-xs uppercase tracking-[0.25em] text-royal-gold font-semibold">Guest Experience</span>
+          <span id="why-kicker" class="text-[11px] uppercase tracking-[0.28em] text-royal-gold font-bold">Guest Experience</span>
           <h2 id="why-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-2">Why Choose Kotla V3 Grand</h2>
-          <p id="why-section-subtitle" class="text-slate-400 text-sm sm:text-base mt-3">Thoughtful amenities designed for business travelers, families, and pilgrims visiting Kovvur &amp; Rajahmundry.</p>
+          <div class="w-16 h-[2px] gold-gradient mx-auto mt-3 rounded-full"></div>
+          <p id="why-section-subtitle" class="text-slate-400 text-sm sm:text-base mt-4">Thoughtful amenities designed for business travelers, families, and pilgrims visiting Kovvur &amp; Rajahmundry.</p>
         </div>
 
         <div id="why-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -245,10 +256,10 @@
 
     <!-- Photo Gallery Section -->
     <section id="gallery" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4 border-b border-white/10 pb-6">
         <div>
-          <span id="gallery-kicker" class="text-xs uppercase tracking-[0.25em] text-royal-gold font-semibold">Visual Tour</span>
-          <h2 id="gallery-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-2">Hotel &amp; Room Gallery</h2>
+          <span id="gallery-kicker" class="text-[11px] uppercase tracking-[0.28em] text-royal-gold font-bold">Visual Tour</span>
+          <h2 id="gallery-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-1.5">Hotel &amp; Room Gallery</h2>
         </div>
         <p id="gallery-section-subtitle" class="text-sm text-slate-400 max-w-md">Explore our lobby, corridors, and clean, modern AC rooms before you book.</p>
       </div>
@@ -259,47 +270,47 @@
     </section>
 
     <!-- Location, Google Map & Verified Reviews -->
-    <section id="location" class="py-16 bg-royal-900/60 border-t border-slate-800">
+    <section id="location" class="py-16 bg-royal-900/50 border-t border-white/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <!-- Location & Contact Card -->
           <div class="lg:col-span-5 space-y-6">
             <div>
-              <span id="loc-kicker" class="text-xs uppercase tracking-[0.25em] text-royal-gold font-semibold">Prime Kovvur Location</span>
-              <h2 id="loc-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-2">Find Us &amp; Guest Reviews</h2>
+              <span id="loc-kicker" class="text-[11px] uppercase tracking-[0.28em] text-royal-gold font-bold">Prime Kovvur Location</span>
+              <h2 id="loc-section-title" class="text-3xl sm:text-4xl font-bold text-white mt-1.5">Find Us &amp; Guest Reviews</h2>
               <p id="loc-section-subtitle" class="text-slate-400 text-sm mt-2">Conveniently situated on Main Road in the heart of Kovvur, with easy connectivity to NH-16, Kovvur Railway Station, and Rajahmundry Airport.</p>
             </div>
 
-            <div class="bg-royal-950 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="corp-card rounded-xl p-6 space-y-4">
               <div>
-                <div class="text-xs text-royal-gold uppercase tracking-wider font-semibold">Hotel Address</div>
-                <p id="contact-address" class="text-sm text-slate-200 mt-1">D.No. 4-6-42, Main Road, Opp. Alluri Seetha Rama Raju Statue, Kovvur, East Godavari Dist., Andhra Pradesh - 534350</p>
+                <div class="text-[11px] text-royal-gold uppercase tracking-widest font-bold">Registered Hotel Address</div>
+                <p id="contact-address" class="text-sm text-slate-200 mt-1.5 leading-relaxed">D.No. 4-6-42, Main Road, Opp. Alluri Seetha Rama Raju Statue, Kovvur, East Godavari Dist., Andhra Pradesh - 534350</p>
               </div>
-              <div class="grid grid-cols-2 gap-4 pt-2 border-t border-slate-800/80">
+              <div class="grid grid-cols-2 gap-4 pt-3 border-t border-white/10">
                 <div>
-                  <div class="text-xs text-slate-400">Front Desk / Booking</div>
-                  <a id="contact-phone" href="tel:+919997169995" class="text-sm font-bold text-white hover:text-royal-gold">+91 99971 69995</a>
+                  <div class="text-[11px] uppercase tracking-wider text-slate-400">Front Desk / Reservations</div>
+                  <a id="contact-phone" href="tel:+919997169995" class="text-sm font-bold text-white hover:text-royal-gold mt-0.5 inline-block">+91 99971 69995</a>
                 </div>
                 <div>
-                  <div class="text-xs text-slate-400">Official Email</div>
-                  <a id="contact-email" href="mailto:kotlasv3grandkovvur@gmail.com" class="text-xs font-semibold text-white hover:text-royal-gold break-all">kotlasv3grandkovvur@gmail.com</a>
+                  <div class="text-[11px] uppercase tracking-wider text-slate-400">Official Email</div>
+                  <a id="contact-email" href="mailto:kotlasv3grandkovvur@gmail.com" class="text-xs font-semibold text-white hover:text-royal-gold break-all mt-0.5 inline-block">kotlasv3grandkovvur@gmail.com</a>
                 </div>
               </div>
-              <div class="pt-2 flex flex-wrap gap-3">
-                <a id="gmb-profile-link" href="https://maps.app.goo.gl/SgW3sfdNCERafHvg7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white transition">
-                  📍 Open in Google Maps &amp; Reviews
+              <div class="pt-3 flex flex-wrap gap-3">
+                <a id="gmb-profile-link" href="https://maps.app.goo.gl/SgW3sfdNCERafHvg7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 text-xs font-semibold text-white transition">
+                  📍 Google Maps &amp; Reviews
                 </a>
-                <button onclick="openBookingModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl gold-gradient text-royal-950 text-xs font-bold cursor-pointer">
-                  💬 Book via WhatsApp
+                <button onclick="openBookingModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg gold-gradient text-royal-950 text-xs font-bold cursor-pointer">
+                  💬 Corporate &amp; Direct Booking
                 </button>
               </div>
             </div>
 
             <!-- Google Review Highlights -->
-            <div class="bg-royal-950 border border-slate-800 rounded-2xl p-5">
+            <div class="corp-card rounded-xl p-5">
               <div class="flex items-center justify-between mb-3">
-                <span class="text-sm font-bold text-white">Verified Guest Highlights</span>
-                <span id="review-score-badge" class="text-xs font-bold text-royal-gold bg-royal-gold/10 px-2.5 py-1 rounded-full">★ 4.7 / 5.0</span>
+                <span class="text-xs uppercase tracking-wider font-bold text-white">Verified Guest Endorsement</span>
+                <span id="review-score-badge" class="text-xs font-bold text-royal-gold bg-royal-gold/10 border border-royal-gold/30 px-2.5 py-1 rounded">★ 4.7 / 5.0</span>
               </div>
               <p id="review-quote-text" class="text-xs text-slate-300 italic leading-relaxed">"Very neat and clean rooms right on Kovvur Main Road. Courteous staff, peaceful stay, and easy access to Godavari Ghat &amp; Rajahmundry."</p>
             </div>
@@ -307,7 +318,7 @@
 
           <!-- Embedded Google Map -->
           <div class="lg:col-span-7">
-            <div class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-royal-950 h-[420px]">
+            <div class="rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-royal-950 h-[430px]">
               <iframe
                 id="google-map-iframe"
                 src="https://maps.google.com/maps?q=17.0135,81.7275&hl=en&z=16&iwloc=B&output=embed"
@@ -325,13 +336,13 @@
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-royal-950 border-t border-slate-800 pt-12 pb-8 text-slate-400 text-sm">
+    <!-- Corporate Footer -->
+    <footer class="bg-royal-950 border-t border-white/10 pt-12 pb-8 text-slate-400 text-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
           <div>
-            <div id="footer-brand-name" class="font-royal text-2xl font-bold text-white">KOTLA V3 GRAND</div>
-            <p id="footer-description" class="text-xs text-slate-400 mt-2 leading-relaxed">
+            <div id="footer-brand-name" class="font-royal text-2xl font-bold tracking-wider text-white">KOTLA V3 GRAND</div>
+            <p id="footer-description" class="text-xs text-slate-400 mt-2.5 leading-relaxed">
               Luxury hotel &amp; family lodging in Kovvur, Andhra Pradesh. Committed to spotless hygiene, warm hospitality, and best direct booking value.
             </p>
             <!-- Dynamic Social Media Icons -->
@@ -339,7 +350,7 @@
           </div>
 
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-white mb-3">Quick Links</div>
+            <div class="text-xs font-bold uppercase tracking-[0.18em] text-white mb-3">Quick Navigation</div>
             <ul class="space-y-2 text-xs">
               <li><a id="f-nav-link-1" href="#availability" class="hover:text-royal-gold transition">Check Room Availability</a></li>
               <li><a id="f-nav-link-2" href="#rooms" class="hover:text-royal-gold transition">Rooms &amp; Direct Tariff</a></li>
@@ -349,9 +360,9 @@
           </div>
 
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-white mb-3">Direct Reservations</div>
-            <p id="footer-address" class="text-xs text-slate-400">D.No. 4-6-42, Main Road, Opp. Alluri Seetha Rama Raju Statue, Kovvur, East Godavari Dist., Andhra Pradesh - 534350</p>
-            <p class="text-xs text-royal-gold font-semibold mt-2" id="footer-phone">Phone / WhatsApp: +91 99971 69995</p>
+            <div class="text-xs font-bold uppercase tracking-[0.18em] text-white mb-3">Direct Reservations</div>
+            <p id="footer-address" class="text-xs text-slate-400 leading-relaxed">D.No. 4-6-42, Main Road, Opp. Alluri Seetha Rama Raju Statue, Kovvur, East Godavari Dist., Andhra Pradesh - 534350</p>
+            <p class="text-xs text-royal-gold font-semibold mt-2.5" id="footer-phone">Phone / WhatsApp: +91 99971 69995</p>
             <p class="text-xs text-slate-400 mt-1" id="footer-email">Email: kotlasv3grandkovvur@gmail.com</p>
           </div>
         </div>
@@ -373,13 +384,13 @@
     <!-- Floating WhatsApp Button -->
     <a id="floating-whatsapp-btn" href="https://wa.me/919997169995?text=Hello%20Kotla%20V3%20Grand%20Kovvur%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-full shadow-2xl transition transform hover:scale-105">
       <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-      <span>WhatsApp Booking</span>
+      <span>WhatsApp Desk</span>
     </a>
   </div>
 
   <!-- ==================== DIRECT BOOKING MODAL ==================== -->
   <div id="booking-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-royal-900 border border-royal-gold/40 rounded-2xl max-w-lg w-full p-6 shadow-2xl relative max-h-[92vh] overflow-y-auto">
+    <div class="bg-royal-900 border border-royal-gold/40 rounded-xl max-w-lg w-full p-6 shadow-2xl relative max-h-[92vh] overflow-y-auto">
       <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
       <div class="text-xs uppercase tracking-widest text-royal-gold font-semibold">Direct Website Reservation</div>
       <h3 class="text-2xl font-bold text-white mt-1">Confirm Your Stay</h3>
@@ -389,75 +400,75 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs text-slate-400 mb-1">Guest Full Name *</label>
-            <input type="text" id="book-name" required placeholder="Enter your name" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="text" id="book-name" required placeholder="Enter your name" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
           <div>
             <label class="block text-xs text-slate-400 mb-1">Mobile / WhatsApp Number *</label>
-            <input type="tel" id="book-phone" required placeholder="e.g. 9876543210" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="tel" id="book-phone" required placeholder="e.g. 9876543210" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
         </div>
 
         <div>
           <label class="block text-xs text-slate-400 mb-1">Select Room Category *</label>
-          <select id="book-room-select" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none"></select>
+          <select id="book-room-select" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none"></select>
         </div>
 
         <div class="grid grid-cols-2 gap-4">
           <div>
             <label class="block text-xs text-slate-400 mb-1">Check-in Date *</label>
-            <input type="date" id="book-checkin" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="date" id="book-checkin" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
           <div>
             <label class="block text-xs text-slate-400 mb-1">Check-out Date *</label>
-            <input type="date" id="book-checkout" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="date" id="book-checkout" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
         </div>
 
         <div class="grid grid-cols-2 gap-4">
           <div>
             <label class="block text-xs text-slate-400 mb-1">Number of Rooms *</label>
-            <input type="number" id="book-qty" min="1" max="10" value="1" required class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="number" id="book-qty" min="1" max="10" value="1" required class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
           <div>
             <label class="block text-xs text-slate-400 mb-1">Guests</label>
-            <input type="text" id="book-guests" value="2 Adults" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="text" id="book-guests" value="2 Adults" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
         </div>
 
-        <div id="booking-price-summary" class="bg-royal-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-300"></div>
+        <div id="booking-price-summary" class="bg-royal-950 border border-white/10 rounded-lg p-3 text-xs text-slate-300"></div>
 
-        <button type="submit" class="w-full gold-gradient text-royal-950 font-bold text-sm py-3 rounded-xl shadow-lg hover:opacity-95 transition cursor-pointer">
+        <button type="submit" class="w-full gold-gradient text-royal-950 font-bold text-sm py-3 rounded-lg shadow-lg hover:brightness-105 transition cursor-pointer">
           Confirm Booking &amp; Send on WhatsApp
         </button>
       </form>
     </div>
   </div>
 
-  <!-- ==================== SECRET ADMIN PORTAL (ZERO PUBLIC HINTS) ==================== -->
-  <div id="admin-portal" class="hidden min-h-screen bg-royal-950 text-slate-100">
+  <!-- ==================== SECURE FIREBASE ADMIN PORTAL (NOINDEX & ZERO HINTS) ==================== -->
+  <div id="admin-portal" data-nosnippet class="hidden min-h-screen bg-royal-950 text-slate-100">
     <!-- Admin Login Screen -->
     <div id="admin-login-screen" class="min-h-screen flex items-center justify-center p-4">
-      <div class="bg-royal-900 border border-slate-800 rounded-2xl max-w-md w-full p-7 shadow-2xl">
+      <div class="bg-royal-900 border border-white/10 rounded-xl max-w-md w-full p-7 shadow-2xl">
         <div class="flex items-center justify-between mb-6">
           <div>
-            <span class="text-[11px] uppercase tracking-widest text-royal-gold font-bold">Authorized Access</span>
-            <h2 class="text-2xl font-bold text-white mt-0.5">Control Panel Login</h2>
+            <span class="text-[11px] uppercase tracking-widest text-royal-gold font-bold">Firebase Authenticated</span>
+            <h2 class="text-2xl font-bold text-white mt-0.5">Executive Control Panel</h2>
           </div>
           <button onclick="exitAdminPortal()" class="text-xs text-slate-400 hover:text-white underline cursor-pointer">← Back to Website</button>
         </div>
 
         <form id="admin-login-form" class="space-y-4" autocomplete="off">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Username or Email</label>
-            <input type="text" id="admin-user-input" required placeholder="Enter username or email" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <label class="block text-xs text-slate-400 mb-1">Authorized Email</label>
+            <input type="email" id="admin-user-input" required placeholder="Enter registered admin email" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
           <div>
             <label class="block text-xs text-slate-400 mb-1">Password</label>
-            <input type="password" id="admin-pass-input" required placeholder="Enter password" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+            <input type="password" id="admin-pass-input" required placeholder="Enter password" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
           </div>
           <div id="admin-login-error" class="hidden text-xs text-rose-400"></div>
-          <button type="submit" class="w-full gold-gradient text-royal-950 font-bold text-sm py-3 rounded-xl cursor-pointer">
-            Sign In
+          <button type="submit" id="admin-login-btn" class="w-full gold-gradient text-royal-950 font-bold text-sm py-3 rounded-lg cursor-pointer">
+            Sign In Securely
           </button>
         </form>
       </div>
@@ -465,53 +476,53 @@
 
     <!-- Admin Dashboard Screen -->
     <div id="admin-dashboard-screen" class="hidden">
-      <header class="bg-royal-900 border-b border-slate-800 sticky top-0 z-30">
+      <header class="bg-royal-900 border-b border-white/10 sticky top-0 z-30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-3">
-            <span class="px-2.5 py-1 rounded-lg gold-gradient text-royal-950 font-bold text-xs">FULL CMS</span>
-            <h1 class="font-sans text-lg font-bold text-white">Kotla V3 Grand — Complete Website Control</h1>
+            <span class="px-2.5 py-1 rounded gold-gradient text-royal-950 font-bold text-xs">SECURE CMS</span>
+            <h1 class="font-sans text-base sm:text-lg font-bold text-white">Kotla V3 Grand — Corporate Control Panel</h1>
           </div>
           <div class="flex items-center gap-3">
-            <span id="admin-cloud-indicator" class="text-xs text-emerald-400">● Firebase Live Synced</span>
-            <button onclick="exitAdminPortal()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white cursor-pointer">View Live Site</button>
-            <button onclick="adminLogout()" class="px-3.5 py-2 rounded-xl bg-rose-950/80 border border-rose-800 text-xs font-semibold text-rose-300 cursor-pointer">Logout</button>
+            <span id="admin-cloud-indicator" class="text-xs text-emerald-400">● Firebase Authenticated &amp; Synced</span>
+            <button onclick="exitAdminPortal()" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold text-white cursor-pointer">View Live Site</button>
+            <button onclick="adminLogout()" class="px-3.5 py-2 rounded-lg bg-rose-950/80 border border-rose-800 text-xs font-semibold text-rose-300 cursor-pointer">Logout</button>
           </div>
         </div>
       </header>
 
       <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
         <!-- Admin Navigation Tabs -->
-        <div class="flex flex-wrap gap-2 mb-6 border-b border-slate-800 pb-4">
-          <button onclick="switchAdminTab('tab-rooms')" id="btn-tab-rooms" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-bold gold-gradient text-royal-950 cursor-pointer">Rooms, Tariff &amp; Availability</button>
-          <button onclick="switchAdminTab('tab-bookings')" id="btn-tab-bookings" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Bookings &amp; Date Blocks</button>
-          <button onclick="switchAdminTab('tab-media')" id="btn-tab-media" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Logo, Sizes &amp; Photo Gallery</button>
-          <button onclick="switchAdminTab('tab-content')" id="btn-tab-content" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">All Sections &amp; Why Choose Us</button>
-          <button onclick="switchAdminTab('tab-settings')" id="btn-tab-settings" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Contact, Map, Social &amp; Credentials</button>
+        <div class="flex flex-wrap gap-2 mb-6 border-b border-white/10 pb-4">
+          <button onclick="switchAdminTab('tab-rooms')" id="btn-tab-rooms" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-bold gold-gradient text-royal-950 cursor-pointer">Rooms, Tariff &amp; Availability</button>
+          <button onclick="switchAdminTab('tab-bookings')" id="btn-tab-bookings" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Bookings &amp; Date Blocks</button>
+          <button onclick="switchAdminTab('tab-media')" id="btn-tab-media" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Logo, Sizes &amp; Photo Gallery</button>
+          <button onclick="switchAdminTab('tab-content')" id="btn-tab-content" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">All Sections &amp; Why Choose Us</button>
+          <button onclick="switchAdminTab('tab-settings')" id="btn-tab-settings" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-semibold bg-royal-900 text-slate-300 cursor-pointer">Contact, Map, Social &amp; Password</button>
         </div>
 
         <!-- TAB 1: Rooms & Tariff Management -->
         <div id="tab-rooms" class="admin-tab-panel space-y-6">
           <div class="flex items-center justify-between">
             <h2 class="text-xl font-bold text-white">Manage Room Categories, Pricing &amp; Photos</h2>
-            <button onclick="addNewRoomCategory()" class="px-4 py-2 rounded-xl gold-gradient text-royal-950 font-bold text-xs cursor-pointer">+ Add Room Category</button>
+            <button onclick="addNewRoomCategory()" class="px-4 py-2 rounded-lg gold-gradient text-royal-950 font-bold text-xs cursor-pointer">+ Add Room Category</button>
           </div>
           <div id="admin-rooms-list" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
         </div>
 
         <!-- TAB 2: Bookings & Date Blocks -->
         <div id="tab-bookings" class="admin-tab-panel hidden space-y-6">
-          <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6">
+          <div class="bg-royal-900 border border-white/10 rounded-xl p-6">
             <h3 class="text-base font-bold text-white mb-4">Block Offline / Walk-in Rooms for Specific Dates</h3>
             <form id="admin-block-form" class="grid grid-cols-1 sm:grid-cols-5 gap-3">
-              <select id="block-room-select" class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white"></select>
-              <input type="date" id="block-checkin" required class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
-              <input type="date" id="block-checkout" required class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
-              <input type="number" id="block-qty" min="1" value="1" required placeholder="Rooms" class="bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
-              <button type="submit" class="gold-gradient text-royal-950 font-bold text-xs py-2 px-4 rounded-xl cursor-pointer">Block Dates</button>
+              <select id="block-room-select" class="bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white"></select>
+              <input type="date" id="block-checkin" required class="bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
+              <input type="date" id="block-checkout" required class="bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
+              <input type="number" id="block-qty" min="1" value="1" required placeholder="Rooms" class="bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
+              <button type="submit" class="gold-gradient text-royal-950 font-bold text-xs py-2 px-4 rounded-lg cursor-pointer">Block Dates</button>
             </form>
           </div>
 
-          <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6">
+          <div class="bg-royal-900 border border-white/10 rounded-xl p-6">
             <h3 class="text-base font-bold text-white mb-4">Active Reservations &amp; Date Blocks</h3>
             <div id="admin-bookings-list" class="space-y-3"></div>
           </div>
@@ -520,7 +531,7 @@
         <!-- TAB 3: Logo, Brand Sizes & Photo Gallery -->
         <div id="tab-media" class="admin-tab-panel hidden space-y-6">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
               <h3 class="text-base font-bold text-white">Hotel Logo, Brand Size &amp; Hero Photo</h3>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Upload Custom Logo (PNG/JPG)</label>
@@ -529,7 +540,7 @@
               </div>
 
               <!-- Logo & Brand Name Size Adjusters -->
-              <div class="pt-3 border-t border-slate-800 space-y-3">
+              <div class="pt-3 border-t border-white/10 space-y-3">
                 <div class="text-xs font-bold text-royal-gold">Header Logo &amp; Brand Name Size Controls</div>
                 <div class="grid grid-cols-2 gap-3">
                   <div>
@@ -549,13 +560,13 @@
                     <input type="range" id="set-brand-size-desktop" min="16" max="36" value="24" oninput="previewBrandSizes()" class="w-full accent-amber-400" />
                   </div>
                 </div>
-                <button type="button" onclick="saveBrandSizes()" class="px-4 py-2 rounded-xl gold-gradient text-royal-950 font-bold text-xs cursor-pointer">
+                <button type="button" onclick="saveBrandSizes()" class="px-4 py-2 rounded-lg gold-gradient text-royal-950 font-bold text-xs cursor-pointer">
                   Save &amp; Sync Logo / Name Sizes
                 </button>
               </div>
 
               <!-- Hero Banner Photo & Opacity Control -->
-              <div class="pt-3 border-t border-slate-800 space-y-3">
+              <div class="pt-3 border-t border-white/10 space-y-3">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Upload Hero Banner Background Photo</label>
                   <input type="file" accept="image/*" onchange="handleHeroUpload(event)" class="text-xs text-slate-300" />
@@ -564,20 +575,20 @@
                   <label class="block text-[11px] text-slate-400 mb-1">Hero Background Opacity: <strong id="lbl-hero-opacity" class="text-white">30%</strong></label>
                   <input type="range" id="set-hero-opacity" min="10" max="100" value="30" oninput="previewHeroOpacity()" class="w-full accent-amber-400" />
                 </div>
-                <button type="button" onclick="saveHeroOpacity()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-royal-gold/40 text-royal-gold font-bold text-xs cursor-pointer">
+                <button type="button" onclick="saveHeroOpacity()" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/15 border border-royal-gold/40 text-royal-gold font-bold text-xs cursor-pointer">
                   Save &amp; Sync Hero Opacity
                 </button>
               </div>
             </div>
 
-            <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
               <h3 class="text-base font-bold text-white">Add Photo to Website Gallery</h3>
-              <input type="text" id="new-gallery-caption" placeholder="Photo caption (e.g., Executive Room Interior)" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-xs text-white" />
+              <input type="text" id="new-gallery-caption" placeholder="Photo caption (e.g., Executive Room Interior)" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-xs text-white" />
               <input type="file" accept="image/*" onchange="handleGalleryUpload(event)" class="text-xs text-slate-300" />
             </div>
           </div>
 
-          <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6">
+          <div class="bg-royal-900 border border-white/10 rounded-xl p-6">
             <h3 class="text-base font-bold text-white mb-4">Current Gallery Photos</h3>
             <div id="admin-gallery-list" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4"></div>
           </div>
@@ -586,276 +597,260 @@
         <!-- TAB 4: ALL SECTIONS & WHY CHOOSE US (TOP TO BOTTOM CONTENT EDITOR) -->
         <div id="tab-content" class="admin-tab-panel hidden">
           <form id="admin-content-form" class="space-y-6">
-            <!-- Header, Navigation & Hero Content -->
-            <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
               <h3 class="text-base font-bold text-royal-gold">1. Top Offer Bar, Header, Menu Links &amp; Hero Banner</h3>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Top Header Offer Banner Text</label>
-                <input type="text" id="cnt-top-offer" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="cnt-top-offer" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Header Brand Name</label>
-                  <input type="text" id="cnt-hotel-name" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                  <input type="text" id="cnt-hotel-name" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Header Tagline (Below Brand Name)</label>
-                  <input type="text" id="cnt-tagline" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                  <input type="text" id="cnt-tagline" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Header CTA Button Label</label>
-                  <input type="text" id="cnt-cta-label" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                  <input type="text" id="cnt-cta-label" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Availability Box Heading</label>
-                  <input type="text" id="cnt-avail-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                  <input type="text" id="cnt-avail-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
                 </div>
               </div>
 
-              <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-2 border-t border-slate-800/80">
+              <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-2 border-t border-white/10">
                 <div>
                   <label class="block text-[11px] text-slate-400 mb-1">Nav Link 1</label>
-                  <input type="text" id="cnt-nav-1" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+                  <input type="text" id="cnt-nav-1" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-[11px] text-slate-400 mb-1">Nav Link 2</label>
-                  <input type="text" id="cnt-nav-2" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+                  <input type="text" id="cnt-nav-2" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-[11px] text-slate-400 mb-1">Nav Link 3</label>
-                  <input type="text" id="cnt-nav-3" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+                  <input type="text" id="cnt-nav-3" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-[11px] text-slate-400 mb-1">Nav Link 4</label>
-                  <input type="text" id="cnt-nav-4" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+                  <input type="text" id="cnt-nav-4" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-[11px] text-slate-400 mb-1">Nav Link 5</label>
-                  <input type="text" id="cnt-nav-5" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+                  <input type="text" id="cnt-nav-5" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
                 </div>
               </div>
 
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Hero Offer Badge Text</label>
-                <input type="text" id="cnt-offer-text" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="cnt-offer-text" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Hero Main Headline (HTML allowed, e.g. &lt;span class="gold-text"&gt;Kovvur&lt;/span&gt;)</label>
-                <input type="text" id="cnt-hero-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="cnt-hero-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Hero Subtitle Paragraph</label>
-                <textarea id="cnt-hero-subtitle" rows="2" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white"></textarea>
+                <textarea id="cnt-hero-subtitle" rows="2" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white"></textarea>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Trust Badge 1</label>
-                  <input type="text" id="cnt-badge-1" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
+                  <input type="text" id="cnt-badge-1" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Trust Badge 2</label>
-                  <input type="text" id="cnt-badge-2" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
+                  <input type="text" id="cnt-badge-2" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Trust Badge 3</label>
-                  <input type="text" id="cnt-badge-3" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white" />
+                  <input type="text" id="cnt-badge-3" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3 py-2 text-xs text-white" />
                 </div>
               </div>
             </div>
 
-            <!-- Rooms, Gallery & Location Section Headings & Kickers -->
-            <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
               <h3 class="text-base font-bold text-royal-gold">2. Rooms, Gallery &amp; Location Headings</h3>
               <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Rooms Top Label (Kicker)</label>
-                  <input type="text" id="cnt-rooms-kicker" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-rooms-kicker" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Rooms Section Title</label>
-                  <input type="text" id="cnt-rooms-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-rooms-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Rooms Section Subtitle</label>
-                  <input type="text" id="cnt-rooms-subtitle" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-rooms-subtitle" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Gallery Top Label (Kicker)</label>
-                  <input type="text" id="cnt-gallery-kicker" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-gallery-kicker" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Gallery Section Title</label>
-                  <input type="text" id="cnt-gallery-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-gallery-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Gallery Section Subtitle</label>
-                  <input type="text" id="cnt-gallery-subtitle" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-gallery-subtitle" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Location Top Label (Kicker)</label>
-                  <input type="text" id="cnt-loc-kicker" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-loc-kicker" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Location &amp; Reviews Title</label>
-                  <input type="text" id="cnt-loc-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-loc-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Location Section Subtitle</label>
-                  <input type="text" id="cnt-loc-subtitle" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-loc-subtitle" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
               </div>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-slate-800/80">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-white/10">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Google Review Score Badge</label>
-                  <input type="text" id="cnt-review-score" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-review-score" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Featured Guest Review Quote</label>
-                  <input type="text" id="cnt-review-quote" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-review-quote" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
               </div>
             </div>
 
-            <!-- Why Choose Kotla V3 Grand Section & Feature Cards -->
-            <div class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <div class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <h3 class="text-base font-bold text-royal-gold">3. "Why Choose Kotla V3 Grand" Section &amp; Feature Cards</h3>
-                <button type="button" onclick="addWhyChooseCard()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-royal-gold cursor-pointer">+ Add Feature Card</button>
+                <button type="button" onclick="addWhyChooseCard()" class="px-3 py-1.5 rounded bg-white/10 hover:bg-white/15 text-xs font-semibold text-royal-gold cursor-pointer">+ Add Feature Card</button>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Section Kicker (Small Top Label)</label>
-                  <input type="text" id="cnt-why-kicker" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-why-kicker" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
-                  <label class="block text-xs text-slate-400 mb-1">Section Heading (e.g. Why Choose Kotla V3 Grand)</label>
-                  <input type="text" id="cnt-why-title" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <label class="block text-xs text-slate-400 mb-1">Section Heading</label>
+                  <input type="text" id="cnt-why-title" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Section Subtitle</label>
-                  <input type="text" id="cnt-why-subtitle" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="cnt-why-subtitle" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
               </div>
 
               <div id="admin-why-cards-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2"></div>
             </div>
 
-            <button type="submit" class="gold-gradient text-royal-950 font-bold text-sm px-6 py-3 rounded-xl shadow-lg cursor-pointer">
+            <button type="submit" class="gold-gradient text-royal-950 font-bold text-sm px-6 py-3 rounded-lg shadow-lg cursor-pointer">
               Save &amp; Sync All Website Sections
             </button>
           </form>
         </div>
 
-        <!-- TAB 5: Contact, Map, Social, Footer & Admin Credentials -->
+        <!-- TAB 5: Contact, Map, Social, Footer & Firebase Password -->
         <div id="tab-settings" class="admin-tab-panel hidden space-y-6">
-          <form id="admin-settings-form" class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-5">
+          <form id="admin-settings-form" class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-5">
             <h3 class="text-base font-bold text-white">Contact Info, Google Maps, Social Links &amp; Footer</h3>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label class="block text-xs text-slate-400 mb-1">WhatsApp Booking Number (with 91)</label>
-                <input type="text" id="set-whatsapp" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="set-whatsapp" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Display Phone Number</label>
-                <input type="text" id="set-phone" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="set-phone" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Official Email</label>
-                <input type="email" id="set-email" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="email" id="set-email" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Google Business Profile Link</label>
-                <input type="text" id="set-gmb-link" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+                <input type="text" id="set-gmb-link" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
               </div>
             </div>
 
             <div>
               <label class="block text-xs text-slate-400 mb-1">Hotel Street Address (Updates Contact &amp; Footer)</label>
-              <input type="text" id="set-address" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+              <input type="text" id="set-address" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
             </div>
 
             <div>
               <label class="block text-xs text-slate-400 mb-1">Google Map Embed URL or Full &lt;iframe&gt; Code (Auto-Extracts Embed Link)</label>
-              <input type="text" id="set-map-embed" placeholder="Paste Google Maps 'Embed a map' URL or full <iframe> HTML" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+              <input type="text" id="set-map-embed" placeholder="Paste Google Maps 'Embed a map' URL or full <iframe> HTML" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white" />
             </div>
 
-            <div class="pt-4 border-t border-slate-800 space-y-4">
+            <div class="pt-4 border-t border-white/10 space-y-4">
               <h4 class="text-sm font-bold text-royal-gold">Bottom Footer Text</h4>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Footer Brand Heading</label>
-                  <input type="text" id="set-footer-brand" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-footer-brand" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Footer Copyright Name</label>
-                  <input type="text" id="set-footer-copy" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-footer-copy" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Footer Description Paragraph</label>
-                <textarea id="set-footer-desc" rows="2" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white"></textarea>
+                <textarea id="set-footer-desc" rows="2" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white"></textarea>
               </div>
             </div>
 
-            <div class="pt-4 border-t border-slate-800">
+            <div class="pt-4 border-t border-white/10">
               <h4 class="text-sm font-bold text-royal-gold mb-3">Social Media Links (Leave blank to hide icon)</h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Instagram URL</label>
-                  <input type="text" id="set-instagram" placeholder="https://instagram.com/..." class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-instagram" placeholder="https://instagram.com/..." class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">Facebook URL</label>
-                  <input type="text" id="set-facebook" placeholder="https://facebook.com/..." class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-facebook" placeholder="https://facebook.com/..." class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">YouTube URL</label>
-                  <input type="text" id="set-youtube" placeholder="https://youtube.com/..." class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-youtube" placeholder="https://youtube.com/..." class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
                 <div>
                   <label class="block text-xs text-slate-400 mb-1">X (Twitter) URL</label>
-                  <input type="text" id="set-twitter" placeholder="https://x.com/..." class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white" />
+                  <input type="text" id="set-twitter" placeholder="https://x.com/..." class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2 text-sm text-white" />
                 </div>
               </div>
             </div>
 
-            <div class="pt-4 border-t border-slate-800">
-              <h4 class="text-sm font-bold text-royal-gold mb-2">Firebase Realtime Database Sync Endpoint</h4>
-              <input type="text" id="set-cloud-endpoint" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2 text-xs text-slate-300" />
-            </div>
-
-            <button type="submit" class="gold-gradient text-royal-950 font-bold text-sm px-6 py-3 rounded-xl shadow-lg cursor-pointer">
+            <button type="submit" class="gold-gradient text-royal-950 font-bold text-sm px-6 py-3 rounded-lg shadow-lg cursor-pointer">
               Save All Settings &amp; Sync Globally
             </button>
           </form>
 
-          <!-- Backend-Only Admin Username & Password Change Box -->
-          <form id="admin-credentials-change-form" class="bg-royal-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <!-- Firebase Authenticated Password Change Box -->
+          <form id="admin-credentials-change-form" class="bg-royal-900 border border-white/10 rounded-xl p-6 space-y-4">
             <div>
-              <h3 class="text-base font-bold text-royal-gold">Change Admin Username / Email &amp; Password</h3>
-              <p class="text-xs text-slate-400 mt-1">Once updated, your previous username/email and old password are permanently disabled across all devices.</p>
+              <h3 class="text-base font-bold text-royal-gold">Update Admin Login Password (Firebase Security)</h3>
+              <p class="text-xs text-slate-400 mt-1">Updates your password directly in Firebase Authentication. Old password is immediately revoked.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs text-slate-400 mb-1">New Admin Username or Email *</label>
-                <input type="text" id="cred-new-user" required minlength="4" placeholder="Enter new username or email" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
-              </div>
-              <div>
-                <label class="block text-xs text-slate-400 mb-1">Current Password (Required to Verify) *</label>
-                <input type="password" id="cred-current-pwd" required placeholder="Enter current password" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
-              </div>
-              <div>
                 <label class="block text-xs text-slate-400 mb-1">New Password (Min 6 chars) *</label>
-                <input type="password" id="cred-new-pwd" required minlength="6" placeholder="Enter new password" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+                <input type="password" id="cred-new-pwd" required minlength="6" placeholder="Enter new strong password" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
               </div>
               <div>
                 <label class="block text-xs text-slate-400 mb-1">Confirm New Password *</label>
-                <input type="password" id="cred-confirm-pwd" required minlength="6" placeholder="Re-enter new password" class="w-full bg-royal-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
+                <input type="password" id="cred-confirm-pwd" required minlength="6" placeholder="Re-enter new password" class="w-full bg-royal-950 border border-white/15 rounded-lg px-3.5 py-2.5 text-sm text-white focus:border-royal-gold focus:outline-none" />
               </div>
             </div>
-            <button type="submit" class="px-6 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-royal-gold/40 text-royal-gold font-bold text-xs cursor-pointer">
-              Update Username &amp; Password
+            <button type="submit" class="px-6 py-2.5 rounded-lg bg-white/10 hover:bg-white/15 border border-royal-gold/40 text-royal-gold font-bold text-xs cursor-pointer">
+              Update Admin Password
             </button>
           </form>
         </div>
@@ -863,16 +858,15 @@
     </div>
   </div>
 
-  <!-- ==================== JAVASCRIPT ENGINE ==================== -->
+  <!-- ==================== JAVASCRIPT ENGINE (PRESERVES ALL EXISTING DATA) ==================== -->
   <script>
+    const FIREBASE_WEB_API_KEY = 'AIzaSyDAR0y3sRrHz2pS-BZtOQ0anGjvfucLCrs';
     const FIREBASE_DB_URL = 'https://kotla-v3-grand-default-rtdb.asia-southeast1.firebasedatabase.app/kotla_v3_grand_site.json';
-    const STORAGE_KEY = 'kotla_v3_grand_state_v11';
+    const STORAGE_KEY = 'kotla_v3_grand_state_v12';
+    const AUTH_TOKEN_KEY = 'kv3_fb_id_token';
 
     const DEFAULT_STATE = {
       updatedAt: 0,
-      adminEmail: 'kotlasv3grandkovvur@gmail.com',
-      adminPass: 'kotlav3grand@2026',
-      cloudEndpoint: FIREBASE_DB_URL,
       settings: {
         topOfferBar: '✨ Special Direct Booking Offer: Get Up to 15% Instant Discount + Complimentary Wi-Fi & Early Check-in!',
         hotelName: 'KOTLA V3 GRAND',
@@ -1048,37 +1042,64 @@
       appState.updatedAt = Date.now();
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-      } catch (e) {
-        console.warn('Local storage quota exceeded, syncing directly to Firebase');
-      }
+      } catch (e) {}
 
       if (syncCloud) {
-        const endpoint = appState.cloudEndpoint || FIREBASE_DB_URL;
+        const idToken = sessionStorage.getItem(AUTH_TOKEN_KEY);
         const indicator = document.getElementById('admin-cloud-indicator');
-        if (indicator) indicator.textContent = '⏳ Syncing to Firebase...';
+        if (!idToken) {
+          if (indicator) indicator.textContent = '⚠ Session Expired — Please Login Again';
+          alert('Your admin session expired. Please sign in again to save changes.');
+          adminLogout();
+          return false;
+        }
+        if (indicator) indicator.textContent = '⏳ Syncing Securely...';
         try {
-          const res = await fetch(endpoint, {
+          const cleanPayload = { ...appState };
+          delete cleanPayload.adminEmail;
+          delete cleanPayload.adminPass;
+          delete cleanPayload.cloudEndpoint;
+
+          const res = await fetch(`${FIREBASE_DB_URL}?auth=${encodeURIComponent(idToken)}`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(appState)
+            body: JSON.stringify(cleanPayload)
           });
+          if (res.status === 401 || res.status === 403) {
+            if (indicator) indicator.textContent = '⚠ Unauthorized / Token Expired';
+            alert('Authorization failed or session expired. Please login again.');
+            adminLogout();
+            return false;
+          }
           if (res.ok && indicator) {
-            indicator.textContent = '● Firebase Live Synced (' + new Date().toLocaleTimeString() + ')';
+            indicator.textContent = '● Firebase Authenticated & Synced (' + new Date().toLocaleTimeString() + ')';
+            return true;
           }
         } catch (err) {
-          if (indicator) indicator.textContent = '⚠ Offline / Sync Pending';
+          if (indicator) indicator.textContent = '⚠ Network Error';
         }
       }
+      return false;
+    }
+
+    async function saveGuestBookingToCloud(bookingObj) {
+      const bookingsUrl = FIREBASE_DB_URL.replace(/\.json$/, '/bookings.json');
+      try {
+        await fetch(bookingsUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(bookingObj)
+        });
+      } catch (e) {}
     }
 
     async function syncFromCloud() {
-      const endpoint = appState.cloudEndpoint || FIREBASE_DB_URL;
       const badge = document.getElementById('sync-status-badge');
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 1800);
 
       try {
-        const res = await fetch(endpoint + '?t=' + Date.now(), {
+        const res = await fetch(`${FIREBASE_DB_URL}?t=${Date.now()}`, {
           cache: 'no-store',
           signal: controller.signal
         });
@@ -1089,7 +1110,7 @@
             appState = mergeState(remote);
             try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
           }
-          if (badge) badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live Sync Active';
+          if (badge) badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live Inventory Synced';
         }
       } catch (e) {
         clearTimeout(timeoutId);
@@ -1196,10 +1217,15 @@
 
       const displayBrand = s.hotelName || 'Kotla V3 Grand';
       const displayTagline = s.tagline || 'Luxury Hotel & Rooms in Kovvur';
-      document.title = `${displayBrand} | ${displayTagline}`;
+      const fullTitle = `${displayBrand} | ${displayTagline}`;
+      document.title = fullTitle;
+      const ogTitleEl = document.getElementById('og-title');
+      if (ogTitleEl) ogTitleEl.setAttribute('content', fullTitle);
       const metaDescEl = document.getElementById('meta-desc');
-      if (metaDescEl && s.heroSubtitle) {
-        metaDescEl.setAttribute('content', s.heroSubtitle);
+      const ogDescEl = document.getElementById('og-desc');
+      if (s.heroSubtitle) {
+        if (metaDescEl) metaDescEl.setAttribute('content', s.heroSubtitle);
+        if (ogDescEl) ogDescEl.setAttribute('content', s.heroSubtitle);
       }
 
       document.getElementById('top-offer-bar-text').textContent = s.topOfferBar || '✨ Special Direct Booking Offer: Get Up to 15% Instant Discount + Complimentary Wi-Fi & Early Check-in!';
@@ -1248,9 +1274,13 @@
       const whyGrid = document.getElementById('why-cards-grid');
       if (whyGrid) {
         const cards = s.whyCards || [];
-        whyGrid.innerHTML = cards.map((card) => `
-          <div class="bg-royal-950 border border-slate-800 p-6 rounded-2xl">
-            <div class="text-royal-gold font-bold text-lg mb-2">${escapeHtml(card.title)}</div>
+        whyGrid.innerHTML = cards.map((card, i) => `
+          <div class="corp-card p-6 rounded-xl transition">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[11px] font-bold tracking-widest text-royal-gold uppercase">0${i + 1}</span>
+              <span class="w-6 h-[1px] bg-royal-gold/40"></span>
+            </div>
+            <div class="text-white font-bold text-lg mb-2">${escapeHtml(card.title)}</div>
             <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">${escapeHtml(card.desc)}</p>
           </div>
         `).join('');
@@ -1297,7 +1327,7 @@
       ];
       socialContainer.innerHTML = socialItems
         .filter((item) => socials[item.key] && socials[item.key].trim() !== '')
-        .map((item) => `<a href="${escapeAttr(socials[item.key].trim())}" target="_blank" rel="noopener noreferrer" aria-label="${item.label}" class="w-9 h-9 rounded-full bg-slate-900 border border-slate-700 hover:border-royal-gold text-slate-300 hover:text-royal-gold flex items-center justify-center transition"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">${item.svg}</svg></a>`)
+        .map((item) => `<a href="${escapeAttr(socials[item.key].trim())}" target="_blank" rel="noopener noreferrer" aria-label="${item.label}" class="w-9 h-9 rounded-lg bg-white/5 border border-white/10 hover:border-royal-gold text-slate-300 hover:text-royal-gold flex items-center justify-center transition"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">${item.svg}</svg></a>`)
         .join('');
 
       const searchSelect = document.getElementById('search-room-type');
@@ -1317,10 +1347,10 @@
         const isSoldOut = avail <= 0;
         const waText = encodeURIComponent(`Hello ${s.hotelName || 'Kotla V3 Grand'}, I want to book ${r.name} (₹${r.price}/night)${ci && co ? ` from ${ci} to ${co}` : ''}.`);
         return `
-          <div class="bg-royal-900 border border-slate-800 hover:border-royal-gold/40 rounded-2xl overflow-hidden flex flex-col shadow-xl transition">
-            <div class="relative h-56 bg-royal-950">
-              <img src="${r.image}" alt="${escapeAttr(r.name)}" class="w-full h-full object-cover" />
-              <div class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold ${isSoldOut ? 'bg-rose-600 text-white' : 'bg-emerald-600/95 text-white'}">
+          <div class="corp-card rounded-xl overflow-hidden flex flex-col shadow-xl transition group">
+            <div class="relative h-56 bg-royal-950 overflow-hidden">
+              <img src="${r.image}" alt="${escapeAttr(r.name)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <div class="absolute top-3 right-3 px-3 py-1 rounded text-[11px] font-bold tracking-wide ${isSoldOut ? 'bg-rose-600 text-white' : 'bg-emerald-600/95 text-white'}">
                 ${isSoldOut ? 'Sold Out for Selected Dates' : `${avail} Room${avail > 1 ? 's' : ''} Available`}
               </div>
             </div>
@@ -1328,23 +1358,23 @@
               <div>
                 <div class="flex items-start justify-between gap-2">
                   <h3 class="text-2xl font-bold text-white">${escapeHtml(r.name)}</h3>
-                  <div class="text-right">
+                  <div class="text-right shrink-0">
                     <span class="text-xl font-bold text-royal-gold">₹${Number(r.price).toLocaleString('en-IN')}</span>
-                    <span class="block text-[11px] text-slate-400">per night</span>
+                    <span class="block text-[10px] uppercase tracking-wider text-slate-400">per night</span>
                   </div>
                 </div>
-                <div class="mt-2 flex items-center gap-3 text-xs text-slate-400">
+                <div class="mt-2.5 flex items-center gap-3 text-xs text-slate-400">
                   <span>👥 ${escapeHtml(r.capacity)}</span>
                   <span>•</span>
                   <span>📐 ${escapeHtml(r.size)}</span>
                 </div>
                 <p class="mt-3 text-xs text-slate-300 leading-relaxed">${escapeHtml(r.amenities)}</p>
               </div>
-              <div class="mt-6 pt-4 border-t border-slate-800 grid grid-cols-2 gap-2.5">
-                <button ${isSoldOut ? 'disabled' : ''} onclick="openBookingModal('${escapeAttr(r.id)}')" class="py-2.5 px-3 rounded-xl text-xs font-bold ${isSoldOut ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'gold-gradient text-royal-950 hover:opacity-95 cursor-pointer'}">
+              <div class="mt-6 pt-4 border-t border-white/10 grid grid-cols-2 gap-2.5">
+                <button ${isSoldOut ? 'disabled' : ''} onclick="openBookingModal('${escapeAttr(r.id)}')" class="py-2.5 px-3 rounded-lg text-xs font-bold ${isSoldOut ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'gold-gradient text-royal-950 hover:brightness-105 cursor-pointer'}">
                   ${isSoldOut ? 'Unavailable' : 'Book Online'}
                 </button>
-                <a href="https://wa.me/${cleanWa}?text=${waText}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-600/20 border border-emerald-500/40 hover:bg-emerald-600/30 text-emerald-300 text-xs font-bold text-center transition">
+                <a href="https://wa.me/${cleanWa}?text=${waText}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-lg bg-emerald-600/15 border border-emerald-500/35 hover:bg-emerald-600/25 text-emerald-300 text-xs font-bold text-center transition">
                   WhatsApp Enquiry
                 </a>
               </div>
@@ -1355,10 +1385,10 @@
 
       const galleryGrid = document.getElementById('gallery-grid');
       galleryGrid.innerHTML = appState.gallery.map((g) => `
-        <div class="group relative rounded-2xl overflow-hidden border border-slate-800 bg-royal-900 h-64">
+        <div class="group relative rounded-xl overflow-hidden border border-white/10 bg-royal-900 h-64">
           <img src="${g.url}" alt="${escapeAttr(g.caption)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4">
-            <p class="text-xs font-semibold text-white">${escapeHtml(g.caption)}</p>
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-4">
+            <p class="text-xs font-semibold tracking-wide text-white">${escapeHtml(g.caption)}</p>
           </div>
         </div>
       `).join('');
@@ -1401,17 +1431,17 @@
       const matching = appState.rooms.filter((r) => filterRoom === 'all' || r.id === filterRoom);
       resultsBox.classList.remove('hidden');
       resultsBox.innerHTML = `
-        <div class="text-xs text-slate-300 mb-3">Showing live availability for <strong class="text-white">${escapeHtml(ci)}</strong> to <strong class="text-white">${escapeHtml(co)}</strong>:</div>
+        <div class="text-xs text-slate-300 mb-3">Live corporate &amp; direct tariff availability for <strong class="text-white">${escapeHtml(ci)}</strong> to <strong class="text-white">${escapeHtml(co)}</strong>:</div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           ${matching.map((r) => {
             const avail = getAvailableRoomsCount(r.id, ci, co);
             return `
-              <div class="bg-royal-950 border border-slate-800 rounded-xl p-3 flex items-center justify-between">
+              <div class="bg-royal-950 border border-white/10 rounded-lg p-3 flex items-center justify-between">
                 <div>
                   <div class="text-xs font-bold text-white">${escapeHtml(r.name)}</div>
                   <div class="text-[11px] ${avail > 0 ? 'text-emerald-400' : 'text-rose-400'}">${avail > 0 ? avail + ' rooms left' : 'Sold out'} • ₹${Number(r.price)}/night</div>
                 </div>
-                ${avail > 0 ? `<button onclick="openBookingModal('${escapeAttr(r.id)}')" class="px-3 py-1.5 rounded-lg gold-gradient text-royal-950 font-bold text-[11px] cursor-pointer">Select</button>` : ''}
+                ${avail > 0 ? `<button onclick="openBookingModal('${escapeAttr(r.id)}')" class="px-3 py-1.5 rounded gold-gradient text-royal-950 font-bold text-[11px] cursor-pointer">Select</button>` : ''}
               </div>
             `;
           }).join('')}
@@ -1481,7 +1511,7 @@
       const room = appState.rooms.find((r) => r.id === roomId);
       const bookingId = 'KV3-' + Math.floor(100000 + Math.random() * 900000);
 
-      appState.bookings.unshift({
+      const newBooking = {
         id: bookingId,
         type: 'Guest Booking',
         guestName,
@@ -1493,14 +1523,26 @@
         qty,
         guests,
         createdAt: new Date().toISOString()
-      });
+      };
 
-      await saveState(true);
+      appState.bookings.unshift(newBooking);
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (err) {}
+      await saveGuestBookingToCloud(newBooking);
+
       renderPublicSite();
       closeBookingModal();
 
       const waNum = (appState.settings.whatsapp || '919997169995').replace(/\D/g, '');
-      const msg = `Hello ${appState.settings.hotelName || 'Kotla V3 Grand'}, I have reserved a room on your website:\n\n*Booking ID:* ${bookingId}\n*Guest:* ${guestName} (${guestPhone})\n*Room:* ${room ? room.name : roomId} (${qty} Room)\n*Check-in:* ${checkIn}\n*Check-out:* ${checkOut}\n*Guests:* ${guests}\n\nPlease confirm my reservation.`;
+      const msg = `Hello ${appState.settings.hotelName || 'Kotla V3 Grand'}, I have reserved a room on your website:
+
+*Booking ID:* ${bookingId}
+*Guest:* ${guestName} (${guestPhone})
+*Room:* ${room ? room.name : roomId} (${qty} Room)
+*Check-in:* ${checkIn}
+*Check-out:* ${checkOut}
+*Guests:* ${guests}
+
+Please confirm my reservation.`;
       window.open(`https://wa.me/${waNum}?text=${encodeURIComponent(msg)}`, '_blank');
     });
 
@@ -1508,11 +1550,19 @@
       document.getElementById('mobile-menu').classList.toggle('hidden');
     }
 
-    // ==================== SECRET ADMIN TRIGGERS ====================
+    // ==================== FIREBASE AUTH ADMIN PORTAL ====================
+    function setRobotsNoIndex(blockIndex) {
+      const robotsMeta = document.getElementById('meta-robots');
+      if (robotsMeta) {
+        robotsMeta.setAttribute('content', blockIndex ? 'noindex, nofollow' : 'index, follow');
+      }
+    }
+
     function openAdminPortal() {
+      setRobotsNoIndex(true);
       document.getElementById('public-site').classList.add('hidden');
       document.getElementById('admin-portal').classList.remove('hidden');
-      if (sessionStorage.getItem('kv3_admin_logged_in') === 'true') {
+      if (sessionStorage.getItem(AUTH_TOKEN_KEY)) {
         showAdminDashboard();
       } else {
         document.getElementById('admin-login-screen').classList.remove('hidden');
@@ -1521,6 +1571,7 @@
     }
 
     function exitAdminPortal() {
+      setRobotsNoIndex(false);
       document.getElementById('admin-portal').classList.add('hidden');
       document.getElementById('public-site').classList.remove('hidden');
       revealPublicSite();
@@ -1554,28 +1605,51 @@
       }
     });
 
+    // Firebase Identity Toolkit Email/Password Sign-In
     document.getElementById('admin-login-form').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const userVal = document.getElementById('admin-user-input').value.trim().toLowerCase();
-      const passVal = document.getElementById('admin-pass-input').value;
+      const email = document.getElementById('admin-user-input').value.trim();
+      const password = document.getElementById('admin-pass-input').value;
       const err = document.getElementById('admin-login-error');
+      const btn = document.getElementById('admin-login-btn');
 
-      await syncFromCloud();
-
-      const storedUser = String(appState.adminEmail || '').trim().toLowerCase();
-      if (userVal === storedUser && passVal === appState.adminPass) {
-        sessionStorage.setItem('kv3_admin_logged_in', 'true');
-        err.classList.add('hidden');
-        document.getElementById('admin-pass-input').value = '';
-        showAdminDashboard();
-      } else {
-        err.textContent = 'Invalid username/email or password.';
+      if (!FIREBASE_WEB_API_KEY) {
+        err.textContent = 'Authentication configuration missing.';
         err.classList.remove('hidden');
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Verifying with Firebase...';
+      err.classList.add('hidden');
+
+      try {
+        const res = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${encodeURIComponent(FIREBASE_WEB_API_KEY)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password, returnSecureToken: true })
+        });
+        const data = await res.json();
+        if (res.ok && data.idToken) {
+          sessionStorage.setItem(AUTH_TOKEN_KEY, data.idToken);
+          document.getElementById('admin-pass-input').value = '';
+          await syncFromCloud();
+          showAdminDashboard();
+        } else {
+          err.textContent = 'Invalid email or password.';
+          err.classList.remove('hidden');
+        }
+      } catch (networkErr) {
+        err.textContent = 'Network error. Please check your connection.';
+        err.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Sign In Securely';
       }
     });
 
     function adminLogout() {
-      sessionStorage.removeItem('kv3_admin_logged_in');
+      sessionStorage.removeItem(AUTH_TOKEN_KEY);
       exitAdminPortal();
     }
 
@@ -1600,7 +1674,7 @@
     function renderAdminDashboard() {
       const roomsList = document.getElementById('admin-rooms-list');
       roomsList.innerHTML = appState.rooms.map((r, idx) => `
-        <div class="bg-royal-900 border border-slate-800 rounded-2xl p-5 space-y-3">
+        <div class="bg-royal-900 border border-white/10 rounded-xl p-5 space-y-3">
           <div class="flex items-center justify-between">
             <span class="text-xs font-bold text-royal-gold uppercase">Room Category #${idx + 1}</span>
             <button onclick="deleteRoomCategory(${idx})" class="text-xs text-rose-400 hover:underline cursor-pointer">Delete</button>
@@ -1608,24 +1682,24 @@
           <div class="grid grid-cols-2 gap-3">
             <div>
               <label class="block text-[11px] text-slate-400">Room Name</label>
-              <input type="text" value="${escapeAttr(r.name)}" onchange="updateRoomField(${idx}, 'name', this.value)" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+              <input type="text" value="${escapeAttr(r.name)}" onchange="updateRoomField(${idx}, 'name', this.value)" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
             </div>
             <div>
               <label class="block text-[11px] text-slate-400">Tariff / Night (₹)</label>
-              <input type="number" value="${Number(r.price)}" onchange="updateRoomField(${idx}, 'price', Number(this.value))" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+              <input type="number" value="${Number(r.price)}" onchange="updateRoomField(${idx}, 'price', Number(this.value))" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
             </div>
             <div>
               <label class="block text-[11px] text-slate-400">Total Inventory Rooms</label>
-              <input type="number" value="${Number(r.totalRooms)}" onchange="updateRoomField(${idx}, 'totalRooms', Number(this.value))" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+              <input type="number" value="${Number(r.totalRooms)}" onchange="updateRoomField(${idx}, 'totalRooms', Number(this.value))" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
             </div>
             <div>
               <label class="block text-[11px] text-slate-400">Capacity</label>
-              <input type="text" value="${escapeAttr(r.capacity)}" onchange="updateRoomField(${idx}, 'capacity', this.value)" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+              <input type="text" value="${escapeAttr(r.capacity)}" onchange="updateRoomField(${idx}, 'capacity', this.value)" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
             </div>
           </div>
           <div>
             <label class="block text-[11px] text-slate-400">Amenities</label>
-            <input type="text" value="${escapeAttr(r.amenities)}" onchange="updateRoomField(${idx}, 'amenities', this.value)" class="w-full bg-royal-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white" />
+            <input type="text" value="${escapeAttr(r.amenities)}" onchange="updateRoomField(${idx}, 'amenities', this.value)" class="w-full bg-royal-950 border border-white/15 rounded px-2.5 py-1.5 text-xs text-white" />
           </div>
           <div>
             <label class="block text-[11px] text-slate-400 mb-1">Upload Room Photo (Auto-Syncs Across All Devices)</label>
@@ -1641,20 +1715,20 @@
         bList.innerHTML = '<p class="text-xs text-slate-400">No bookings or date blocks yet.</p>';
       } else {
         bList.innerHTML = appState.bookings.map((b, idx) => `
-          <div class="bg-royal-950 border border-slate-800 rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div class="bg-royal-950 border border-white/10 rounded-lg p-3.5 flex flex-wrap items-center justify-between gap-3">
             <div>
               <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-royal-gold/15 text-royal-gold">${escapeHtml(b.type)}</span>
               <span class="text-xs font-bold text-white ml-2">${escapeHtml(b.guestName)}</span>
               <span class="text-xs text-slate-400 ml-2">(${escapeHtml(b.guestPhone || 'Offline')})</span>
               <div class="text-xs text-slate-300 mt-1">${escapeHtml(b.roomName)} • <strong>${Number(b.qty)} Room(s)</strong> • ${escapeHtml(b.checkIn)} to ${escapeHtml(b.checkOut)}</div>
             </div>
-            <button onclick="deleteBooking(${idx})" class="px-3 py-1.5 rounded-lg bg-rose-950 border border-rose-800 text-rose-300 text-xs cursor-pointer">Release / Delete</button>
+            <button onclick="deleteBooking(${idx})" class="px-3 py-1.5 rounded bg-rose-950 border border-rose-800 text-rose-300 text-xs cursor-pointer">Release / Delete</button>
           </div>
         `).join('');
       }
 
       document.getElementById('admin-gallery-list').innerHTML = appState.gallery.map((g, idx) => `
-        <div class="relative rounded-xl overflow-hidden border border-slate-800 bg-royal-950">
+        <div class="relative rounded-lg overflow-hidden border border-white/10 bg-royal-950">
           <img src="${g.url}" class="w-full h-32 object-cover" />
           <div class="p-2 flex items-center justify-between gap-1">
             <span class="text-[11px] text-slate-300 truncate">${escapeHtml(g.caption)}</span>
@@ -1691,9 +1765,10 @@
       appState.settings.brandSizeMobile = Number(document.getElementById('set-brand-size-mobile').value || 18);
       appState.settings.brandSizeDesktop = Number(document.getElementById('set-brand-size-desktop').value || 24);
 
-      await saveState(true);
-      renderPublicSite();
-      alert('Logo & Brand Name sizes saved and synced across all devices!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Logo & Brand Name sizes saved and synced across all devices!');
+      }
     }
 
     function previewHeroOpacity() {
@@ -1705,9 +1780,10 @@
     async function saveHeroOpacity() {
       const op = Number(document.getElementById('set-hero-opacity').value || 30);
       appState.settings.heroOpacity = op;
-      await saveState(true);
-      renderPublicSite();
-      alert('Hero background opacity (' + op + '%) saved and synced across all devices!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Hero background opacity (' + op + '%) saved and synced across all devices!');
+      }
     }
 
     async function updateRoomField(idx, field, value) {
@@ -1727,9 +1803,10 @@
         amenities: 'King Bed • AC • Smart TV • Free Wi-Fi',
         image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80'
       });
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     }
 
     async function deleteRoomCategory(idx) {
@@ -1738,9 +1815,10 @@
         return;
       }
       appState.rooms.splice(idx, 1);
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     }
 
     async function handleRoomPhotoUpload(event, idx) {
@@ -1748,9 +1826,10 @@
       if (!file) return;
       const compressed = await compressImageFile(file, 650, 0.72);
       appState.rooms[idx].image = compressed;
-      await saveState(true);
-      renderPublicSite();
-      alert('Room photo updated & synced to Firebase!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Room photo updated & synced to Firebase!');
+      }
     }
 
     async function handleLogoUpload(event) {
@@ -1758,15 +1837,15 @@
       if (!file) return;
       const compressed = await compressImageFile(file, 300, 0.8);
       appState.settings.logo = compressed;
-      await saveState(true);
-      renderPublicSite();
-      alert('Hotel logo updated & synced across all devices!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Hotel logo updated & synced across all devices!');
+      }
     }
 
     async function resetLogo() {
       appState.settings.logo = '';
-      await saveState(true);
-      renderPublicSite();
+      if (await saveState(true)) renderPublicSite();
     }
 
     async function handleHeroUpload(event) {
@@ -1774,9 +1853,10 @@
       if (!file) return;
       const compressed = await compressImageFile(file, 900, 0.72);
       appState.settings.heroImage = compressed;
-      await saveState(true);
-      renderPublicSite();
-      alert('Hero background updated & synced!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Hero background updated & synced!');
+      }
     }
 
     async function handleGalleryUpload(event) {
@@ -1786,16 +1866,18 @@
       const compressed = await compressImageFile(file, 650, 0.72);
       appState.gallery.push({ id: 'g-' + Date.now(), caption, url: compressed });
       document.getElementById('new-gallery-caption').value = '';
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     }
 
     async function deleteGalleryPhoto(idx) {
       appState.gallery.splice(idx, 1);
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     }
 
     document.getElementById('admin-block-form').addEventListener('submit', async (e) => {
@@ -1819,29 +1901,31 @@
         createdAt: new Date().toISOString()
       });
 
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     });
 
     async function deleteBooking(idx) {
       appState.bookings.splice(idx, 1);
-      await saveState(true);
-      renderAdminDashboard();
-      renderPublicSite();
+      if (await saveState(true)) {
+        renderAdminDashboard();
+        renderPublicSite();
+      }
     }
 
     function renderAdminWhyCards() {
       const container = document.getElementById('admin-why-cards-list');
       const cards = appState.settings.whyCards || [];
       container.innerHTML = cards.map((card, idx) => `
-        <div class="bg-royal-950 border border-slate-800 rounded-xl p-4 space-y-2">
+        <div class="bg-royal-950 border border-white/10 rounded-lg p-4 space-y-2">
           <div class="flex items-center justify-between">
             <span class="text-[11px] font-bold text-royal-gold">Feature Card #${idx + 1}</span>
             <button type="button" onclick="deleteWhyChooseCard(${idx})" class="text-xs text-rose-400 hover:underline cursor-pointer">Remove</button>
           </div>
-          <input type="text" value="${escapeAttr(card.title)}" onchange="updateWhyCardField(${idx}, 'title', this.value)" placeholder="Card Title" class="w-full bg-royal-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white" />
-          <textarea rows="2" onchange="updateWhyCardField(${idx}, 'desc', this.value)" placeholder="Card Description" class="w-full bg-royal-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white">${escapeHtml(card.desc || '')}</textarea>
+          <input type="text" value="${escapeAttr(card.title)}" onchange="updateWhyCardField(${idx}, 'title', this.value)" placeholder="Card Title" class="w-full bg-royal-900 border border-white/15 rounded px-3 py-1.5 text-xs text-white" />
+          <textarea rows="2" onchange="updateWhyCardField(${idx}, 'desc', this.value)" placeholder="Card Description" class="w-full bg-royal-900 border border-white/15 rounded px-3 py-1.5 text-xs text-white">${escapeHtml(card.desc || '')}</textarea>
         </div>
       `).join('');
     }
@@ -1927,8 +2011,6 @@
       document.getElementById('set-facebook').value = (s.socials && s.socials.facebook) || '';
       document.getElementById('set-youtube').value = (s.socials && s.socials.youtube) || '';
       document.getElementById('set-twitter').value = (s.socials && s.socials.twitter) || '';
-      document.getElementById('set-cloud-endpoint').value = appState.cloudEndpoint || FIREBASE_DB_URL;
-      document.getElementById('cred-new-user').value = appState.adminEmail || '';
     }
 
     document.getElementById('admin-content-form').addEventListener('submit', async (e) => {
@@ -1967,9 +2049,10 @@
       s.whyTitle = document.getElementById('cnt-why-title').value.trim();
       s.whySubtitle = document.getElementById('cnt-why-subtitle').value.trim();
 
-      await saveState(true);
-      renderPublicSite();
-      alert('All sections & Why Choose Us content updated and synced across all devices!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('All sections & Why Choose Us content updated and synced across all devices!');
+      }
     });
 
     document.getElementById('admin-settings-form').addEventListener('submit', async (e) => {
@@ -1991,28 +2074,23 @@
         youtube: document.getElementById('set-youtube').value.trim(),
         twitter: document.getElementById('set-twitter').value.trim()
       };
-      const customEp = document.getElementById('set-cloud-endpoint').value.trim();
-      if (customEp) appState.cloudEndpoint = customEp;
 
-      await saveState(true);
-      renderPublicSite();
-      alert('Contact, Map, Social Links & Footer settings saved and synced globally!');
+      if (await saveState(true)) {
+        renderPublicSite();
+        alert('Contact, Map, Social Links & Footer settings saved and synced globally!');
+      }
     });
 
-    // Backend-Only Admin Username & Password Change Handler
+    // Firebase Auth Password Update Handler
     document.getElementById('admin-credentials-change-form').addEventListener('submit', async (e) => {
       e.preventDefault();
-      const newUser = document.getElementById('cred-new-user').value.trim();
-      const currentPwd = document.getElementById('cred-current-pwd').value;
       const newPwd = document.getElementById('cred-new-pwd').value.trim();
       const confirmPwd = document.getElementById('cred-confirm-pwd').value.trim();
+      const idToken = sessionStorage.getItem(AUTH_TOKEN_KEY);
 
-      if (newUser.length < 4) {
-        alert('Username or email must be at least 4 characters long.');
-        return;
-      }
-      if (currentPwd !== appState.adminPass) {
-        alert('Current password is incorrect.');
+      if (!idToken) {
+        alert('Please log in again before changing your password.');
+        adminLogout();
         return;
       }
       if (newPwd.length < 6) {
@@ -2024,13 +2102,24 @@
         return;
       }
 
-      appState.adminEmail = newUser;
-      appState.adminPass = newPwd;
-      await saveState(true);
-      document.getElementById('cred-current-pwd').value = '';
-      document.getElementById('cred-new-pwd').value = '';
-      document.getElementById('cred-confirm-pwd').value = '';
-      alert('Admin Username & Password updated and synced! Old credentials are now disabled.');
+      try {
+        const res = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:update?key=${encodeURIComponent(FIREBASE_WEB_API_KEY)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ idToken, password: newPwd, returnSecureToken: true })
+        });
+        const data = await res.json();
+        if (res.ok && data.idToken) {
+          sessionStorage.setItem(AUTH_TOKEN_KEY, data.idToken);
+          document.getElementById('cred-new-pwd').value = '';
+          document.getElementById('cred-confirm-pwd').value = '';
+          alert('Firebase Admin Password updated securely! Old password is now permanently disabled.');
+        } else {
+          alert((data.error && data.error.message) || 'Password update failed. Please re-login and try again.');
+        }
+      } catch (err) {
+        alert('Network error while updating password.');
+      }
     });
 
     // Boot Application: fetch fresh Firebase state first so zero stale cache flashes
